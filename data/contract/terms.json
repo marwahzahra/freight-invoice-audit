@@ -1,0 +1,12 @@
+{
+  "fsc_base_diesel_usd": 1.25,
+  "fsc_mpg": 6.0,
+  "fsc_price_week": "EIA weekly price for the week containing the ship date (week starts Monday)",
+  "min_charge_usd": 450.0,
+  "detention_free_hours": 2.0,
+  "detention_rate_per_hour": 75.0,
+  "detention_increment_hours": 0.25,
+  "stop_off_usd": 100.0,
+  "lumper": "pass-through at the receipt amount; not payable without a receipt",
+  "audit_tolerance_usd": 1.0
+}

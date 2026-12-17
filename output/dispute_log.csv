@@ -1,0 +1,518 @@
+invoice_id,carrier,bol,invoice_date,check_name,billed_usd,expected_usd,evidence,variance_usd,action
+INV502432,Carrier D,BOL1402432,2026-01-10,NO_MATCHING_BOL,2962.5,0.0,BOL not found in TMS shipments,2962.5,DISPUTE: short-pay and request credit
+INV502272,Carrier D,BOL102400,2026-01-16,MILES_OVER_LANE,931.7,847.0,billed 242 mi vs contract lane 220 mi,84.7,DISPUTE: short-pay and request credit
+INV502807,Carrier E,BOL102964,2026-01-16,MILES_OVER_LANE,2982.4,2720.0,billed 932 mi vs contract lane 850 mi,262.4,DISPUTE: short-pay and request credit
+INV503555,Carrier E,BOL103769,2026-01-20,MILES_OVER_LANE,1421.4,1266.9,billed 460 mi vs contract lane 410 mi,154.5,DISPUTE: short-pay and request credit
+INV504082,Carrier B,BOL104325,2026-01-20,FSC_WRONG_WEEK,475.0,462.5,billed $0.38/mi vs $0.37/mi for ship week 2026-01-05,12.5,DISPUTE: short-pay and request credit
+INV501603,Carrier A,BOL101698,2026-01-21,LUMPER_NO_RECEIPT,151.0,0.0,"lumper billed, no receipt on POD",151.0,DISPUTE: short-pay and request credit
+INV500289,Carrier B,BOL1400289,2026-01-22,NO_MATCHING_BOL,2542.0,0.0,BOL not found in TMS shipments,2542.0,DISPUTE: short-pay and request credit
+INV505114,Carrier B,BOL105408,2026-01-27,RATE_OVER_CONTRACT,893.2,836.0,billed $4.06/mi vs contract $3.80/mi,57.2,DISPUTE: short-pay and request credit
+INV500598,Carrier H,BOL100635,2026-01-28,RATE_OVER_CONTRACT,6743.1,6224.4,billed $2.73/mi vs contract $2.52/mi,518.7,DISPUTE: short-pay and request credit
+INV500836,Carrier A,BOL100890,2026-01-28,LUMPER_NO_RECEIPT,244.0,0.0,"lumper billed, no receipt on POD",244.0,DISPUTE: short-pay and request credit
+INV505380,Carrier B,BOL105683,2026-01-28,DETENTION_UNSUPPORTED,187.48,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.53 h, 2 h free)",187.48,DISPUTE: short-pay and request credit
+INV501853,Carrier H,BOL101957,2026-01-29,FSC_WRONG_WEEK,30.0,27.75,billed $0.40/mi vs $0.37/mi for ship week 2026-01-12,2.25,DISPUTE: short-pay and request credit
+INV503493,Carrier B,BOL103704,2026-01-30,MILES_OVER_LANE,2638.86,2502.9,billed 854 mi vs contract lane 810 mi,135.96,DISPUTE: short-pay and request credit
+INV505315,Carrier D,BOL105616,2026-01-30,RATE_OVER_CONTRACT,2830.5,2448.0,billed $3.33/mi vs contract $2.88/mi,382.5,DISPUTE: short-pay and request credit
+INV500344,Carrier A,BOL100360,2026-02-01,FSC_WRONG_WEEK,151.7,148.0,billed $0.41/mi vs $0.40/mi for ship week 2026-01-26,3.7,DISPUTE: short-pay and request credit
+INV504019,Carrier B,BOL104257,2026-02-03,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.57 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505231D,Carrier C,BOL105530,2026-02-03,DUPLICATE_BILL,492.55,0.0,BOL already billed on an earlier invoice,492.55,DISPUTE: short-pay and request credit
+INV500497,Carrier H,BOL100522,2026-02-04,LUMPER_NO_RECEIPT,174.0,0.0,"lumper billed, no receipt on POD",174.0,DISPUTE: short-pay and request credit
+INV505424,Carrier E,BOL105731,2026-02-04,MILES_OVER_LANE,1441.5,1271.0,billed 465 mi vs contract lane 410 mi,170.5,DISPUTE: short-pay and request credit
+INV500198,Carrier A,BOL100208,2026-02-06,RATE_OVER_CONTRACT,1896.0,1680.0,billed $3.16/mi vs contract $2.80/mi,216.0,DISPUTE: short-pay and request credit
+INV500722,Carrier G,BOL1400722,2026-02-06,NO_MATCHING_BOL,4540.8,0.0,BOL not found in TMS shipments,4540.8,DISPUTE: short-pay and request credit
+INV500724,Carrier A,BOL100769,2026-02-06,RATE_OVER_CONTRACT,4472.0,3835.6,billed $2.60/mi vs contract $2.23/mi,636.4,DISPUTE: short-pay and request credit
+INV504160,Carrier F,BOL104406,2026-02-07,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.68 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503087,Carrier G,BOL103266,2026-02-08,FSC_WRONG_WEEK,705.2,688.0,billed $0.41/mi vs $0.40/mi for ship week 2026-01-26,17.2,DISPUTE: short-pay and request credit
+INV505040,Carrier E,BOL105330,2026-02-08,FSC_WRONG_WEEK,323.0,314.5,billed $0.38/mi vs $0.37/mi for ship week 2026-01-12,8.5,DISPUTE: short-pay and request credit
+INV502245,Carrier B,BOL102373,2026-02-11,DETENTION_UNSUPPORTED,112.51,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.25 h, 2 h free)",112.51,DISPUTE: short-pay and request credit
+INV503113,Carrier E,BOL103293,2026-02-11,LUMPER_NO_RECEIPT,179.0,0.0,"lumper billed, no receipt on POD",179.0,DISPUTE: short-pay and request credit
+INV503598,Carrier G,BOL103814,2026-02-11,FSC_WRONG_WEEK,210.71,200.9,billed $0.43/mi vs $0.41/mi for ship week 2026-02-02,9.81,DISPUTE: short-pay and request credit
+INV501121,Carrier E,BOL101197,2026-02-13,RATE_OVER_CONTRACT,5356.0,4861.6,billed $2.60/mi vs contract $2.36/mi,494.4,DISPUTE: short-pay and request credit
+INV505219,Carrier B,BOL105518,2026-02-13,RATE_OVER_CONTRACT,861.75,796.5,billed $3.83/mi vs contract $3.54/mi,65.25,DISPUTE: short-pay and request credit
+INV505516,Carrier A,BOL105826,2026-02-13,MILES_OVER_LANE,622.8,558.0,billed 173 mi vs contract lane 155 mi,64.8,DISPUTE: short-pay and request credit
+INV504611,Carrier C,BOL104875,2026-02-14,MILES_OVER_LANE,1460.8,1361.2,billed 440 mi vs contract lane 410 mi,99.6,DISPUTE: short-pay and request credit
+INV501990,Carrier B,BOL1401990,2026-02-16,NO_MATCHING_BOL,2649.2,0.0,BOL not found in TMS shipments,2649.2,DISPUTE: short-pay and request credit
+INV502052,Carrier F,BOL102164,2026-02-18,MILES_OVER_LANE,6026.67,5294.2,billed 2345 mi vs contract lane 2060 mi,732.47,DISPUTE: short-pay and request credit
+INV500793,Carrier H,BOL1400793,2026-02-19,NO_MATCHING_BOL,5872.3,0.0,BOL not found in TMS shipments,5872.3,DISPUTE: short-pay and request credit
+INV502183,Carrier A,BOL102305,2026-02-19,RATE_OVER_CONTRACT,4506.4,3835.6,billed $2.62/mi vs contract $2.23/mi,670.8,DISPUTE: short-pay and request credit
+INV501897,Carrier E,BOL102002,2026-02-21,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505197,Carrier F,BOL105495,2026-02-21,DETENTION_UNSUPPORTED,131.25,18.75,"billed 1.75 h vs 0.25 h supported by POD (dwell 2.38 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV504689,Carrier F,BOL104956,2026-02-22,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 0.97 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV502204,Carrier E,BOL102328,2026-02-23,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.58 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505298,Carrier F,BOL105599,2026-02-23,FSC_WRONG_WEEK,688.0,653.6,billed $0.40/mi vs $0.38/mi for ship week 2026-01-19,34.4,DISPUTE: short-pay and request credit
+INV500433D,Carrier C,BOL100454,2026-02-24,DUPLICATE_BILL,492.55,0.0,BOL already billed on an earlier invoice,492.55,DISPUTE: short-pay and request credit
+INV500693D,Carrier B,BOL100737,2026-02-24,DUPLICATE_BILL,2749.2,0.0,BOL already billed on an earlier invoice,2749.2,DISPUTE: short-pay and request credit
+INV500847,Carrier D,BOL100902,2026-02-24,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.77 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV501620,Carrier A,BOL101715,2026-02-24,MILES_OVER_LANE,1656.82,1489.6,billed 545 mi vs contract lane 490 mi,167.22,DISPUTE: short-pay and request credit
+INV505169,Carrier D,BOL105465,2026-02-24,RATE_OVER_CONTRACT,2249.6,1998.0,billed $3.04/mi vs contract $2.70/mi,251.6,DISPUTE: short-pay and request credit
+INV500147,Carrier E,BOL100153,2026-02-26,RATE_OVER_CONTRACT,5948.7,5095.5,billed $2.51/mi vs contract $2.15/mi,853.2,DISPUTE: short-pay and request credit
+INV500536D,Carrier B,BOL100564,2026-02-26,DUPLICATE_BILL,888.77,0.0,BOL already billed on an earlier invoice,888.77,DISPUTE: short-pay and request credit
+INV504041,Carrier F,BOL104280,2026-02-27,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503798,Carrier A,BOL104026,2026-02-28,FSC_WRONG_WEEK,210.69,200.9,billed $0.43/mi vs $0.41/mi for ship week 2026-02-09,9.79,DISPUTE: short-pay and request credit
+INV503636D,Carrier A,BOL103854,2026-03-01,DUPLICATE_BILL,1670.0,0.0,BOL already billed on an earlier invoice,1670.0,DISPUTE: short-pay and request credit
+INV504056,Carrier A,BOL104297,2026-03-01,MILES_OVER_LANE,594.0,558.0,billed 165 mi vs contract lane 155 mi,36.0,DISPUTE: short-pay and request credit
+INV505088,Carrier F,BOL105382,2026-03-01,FSC_WRONG_WEEK,229.6,224.0,billed $0.41/mi vs $0.40/mi for ship week 2026-01-26,5.6,DISPUTE: short-pay and request credit
+INV505623,Carrier E,BOL105936,2026-03-01,FSC_WRONG_WEEK,245.98,240.0,billed $0.41/mi vs $0.40/mi for ship week 2026-01-26,5.98,DISPUTE: short-pay and request credit
+INV501405,Carrier F,BOL101492,2026-03-02,STOP_OFF_OVER,100.01,0.0,billed 1 stops vs 0 in TMS,100.01,DISPUTE: short-pay and request credit
+INV504112D,Carrier F,BOL104356,2026-03-02,DUPLICATE_BILL,5332.4,0.0,BOL already billed on an earlier invoice,5332.4,DISPUTE: short-pay and request credit
+INV505203D,Carrier E,BOL105501,2026-03-04,DUPLICATE_BILL,1283.3,0.0,BOL already billed on an earlier invoice,1283.3,DISPUTE: short-pay and request credit
+INV502989,Carrier F,BOL103157,2026-03-05,RATE_OVER_CONTRACT,5022.4,4472.0,billed $2.92/mi vs contract $2.60/mi,550.4,DISPUTE: short-pay and request credit
+INV503496,Carrier E,BOL103707,2026-03-05,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.57 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV505546,Carrier H,BOL105857,2026-03-05,FSC_WRONG_WEEK,915.92,873.3,billed $0.43/mi vs $0.41/mi for ship week 2026-02-02,42.62,DISPUTE: short-pay and request credit
+INV500328,Carrier E,BOL100344,2026-03-06,FSC_WRONG_WEEK,885.8,844.6,billed $0.43/mi vs $0.41/mi for ship week 2026-02-02,41.2,DISPUTE: short-pay and request credit
+INV501072,Carrier B,BOL101144,2026-03-06,RATE_OVER_CONTRACT,3237.5,2875.0,billed $2.59/mi vs contract $2.30/mi,362.5,DISPUTE: short-pay and request credit
+INV500916,Carrier A,BOL100974,2026-03-07,FSC_WRONG_WEEK,66.65,63.55,billed $0.43/mi vs $0.41/mi for ship week 2026-02-09,3.1,DISPUTE: short-pay and request credit
+INV502985,Carrier A,BOL103153,2026-03-07,RATE_OVER_CONTRACT,4506.4,3835.6,billed $2.62/mi vs contract $2.23/mi,670.8,DISPUTE: short-pay and request credit
+INV500451,Carrier D,BOL100473,2026-03-08,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.23 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV501799,Carrier D,BOL101901,2026-03-08,FSC_WRONG_WEEK,365.5,348.5,billed $0.43/mi vs $0.41/mi for ship week 2026-02-09,17.0,DISPUTE: short-pay and request credit
+INV503558,Carrier E,BOL103772,2026-03-08,MILES_OVER_LANE,6523.36,5706.2,billed 2355 mi vs contract lane 2060 mi,817.16,DISPUTE: short-pay and request credit
+INV503057,Carrier E,BOL103234,2026-03-09,RATE_OVER_CONTRACT,1938.0,1806.0,billed $3.23/mi vs contract $3.01/mi,132.0,DISPUTE: short-pay and request credit
+INV503718,Carrier A,BOL103940,2026-03-09,MILES_OVER_LANE,2080.08,1926.0,billed 648 mi vs contract lane 600 mi,154.08,DISPUTE: short-pay and request credit
+INV501299,Carrier D,BOL101384,2026-03-10,MILES_OVER_LANE,925.82,855.8,billed 238 mi vs contract lane 220 mi,70.02,DISPUTE: short-pay and request credit
+INV505055D,Carrier C,BOL105345,2026-03-11,DUPLICATE_BILL,1365.29,0.0,BOL already billed on an earlier invoice,1365.29,DISPUTE: short-pay and request credit
+INV502741,Carrier A,BOL102893,2026-03-12,RATE_OVER_CONTRACT,1856.0,1676.8,billed $2.90/mi vs contract $2.62/mi,179.2,DISPUTE: short-pay and request credit
+INV504071,Carrier A,BOL104312,2026-03-12,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV504083,Carrier D,BOL104326,2026-03-13,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV502891,Carrier F,BOL103052,2026-03-14,FSC_WRONG_WEEK,1027.7,979.9,billed $0.43/mi vs $0.41/mi for ship week 2026-02-09,47.8,DISPUTE: short-pay and request credit
+INV504374,Carrier B,BOL104630,2026-03-14,FSC_WRONG_WEEK,537.5,512.5,billed $0.43/mi vs $0.41/mi for ship week 2026-02-09,25.0,DISPUTE: short-pay and request credit
+INV500932D,Carrier D,BOL100993,2026-03-16,DUPLICATE_BILL,4589.2,0.0,BOL already billed on an earlier invoice,4589.2,DISPUTE: short-pay and request credit
+INV503879,Carrier F,BOL104112,2026-03-16,LUMPER_NO_RECEIPT,287.0,0.0,"lumper billed, no receipt on POD",287.0,DISPUTE: short-pay and request credit
+INV501717,Carrier A,BOL101817,2026-03-17,RATE_OVER_CONTRACT,4351.6,3835.6,billed $2.53/mi vs contract $2.23/mi,516.0,DISPUTE: short-pay and request credit
+INV502736,Carrier H,BOL102888,2026-03-17,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.35 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503755,Carrier F,BOL103982,2026-03-17,RATE_OVER_CONTRACT,6859.3,6285.7,billed $2.87/mi vs contract $2.63/mi,573.6,DISPUTE: short-pay and request credit
+INV502646,Carrier H,BOL102794,2026-03-18,FSC_WRONG_WEEK,1086.8,1062.1,billed $0.44/mi vs $0.43/mi for ship week 2026-02-23,24.7,DISPUTE: short-pay and request credit
+INV504727D,Carrier F,BOL104996,2026-03-18,DUPLICATE_BILL,2542.0,0.0,BOL already billed on an earlier invoice,2542.0,DISPUTE: short-pay and request credit
+INV501977,Carrier H,BOL102086,2026-03-21,RATE_OVER_CONTRACT,6669.0,6224.4,billed $2.70/mi vs contract $2.52/mi,444.6,DISPUTE: short-pay and request credit
+INV500145,Carrier E,BOL100151,2026-03-22,RATE_OVER_CONTRACT,1982.4,1741.6,billed $3.54/mi vs contract $3.11/mi,240.8,DISPUTE: short-pay and request credit
+INV502531,Carrier B,BOL102670,2026-03-23,RATE_OVER_CONTRACT,2656.6,2353.2,billed $3.59/mi vs contract $3.18/mi,303.4,DISPUTE: short-pay and request credit
+INV504590,Carrier F,BOL104853,2026-03-23,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.10 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV501728D,Carrier B,BOL101828,2026-03-24,DUPLICATE_BILL,2535.3,0.0,BOL already billed on an earlier invoice,2535.3,DISPUTE: short-pay and request credit
+INV502945,Carrier D,BOL103109,2026-03-25,RATE_OVER_CONTRACT,2353.2,1998.0,billed $3.18/mi vs contract $2.70/mi,355.2,DISPUTE: short-pay and request credit
+INV503593,Carrier B,BOL103808,2026-03-25,RATE_OVER_CONTRACT,2551.5,2203.2,billed $3.15/mi vs contract $2.72/mi,348.3,DISPUTE: short-pay and request credit
+INV504575,Carrier E,BOL104838,2026-03-25,RATE_OVER_CONTRACT,1950.0,1806.0,billed $3.25/mi vs contract $3.01/mi,144.0,DISPUTE: short-pay and request credit
+INV502699,Carrier D,BOL102850,2026-03-26,RATE_OVER_CONTRACT,4196.8,3801.2,billed $2.44/mi vs contract $2.21/mi,395.6,DISPUTE: short-pay and request credit
+INV504783,Carrier D,BOL105055,2026-03-27,LUMPER_NO_RECEIPT,189.0,0.0,"lumper billed, no receipt on POD",189.0,DISPUTE: short-pay and request credit
+INV500404,Carrier A,BOL100424,2026-03-28,LUMPER_NO_RECEIPT,229.0,0.0,"lumper billed, no receipt on POD",229.0,DISPUTE: short-pay and request credit
+INV500233,Carrier B,BOL100247,2026-03-29,LUMPER_NO_RECEIPT,259.0,0.0,"lumper billed, no receipt on POD",259.0,DISPUTE: short-pay and request credit
+INV501101,Carrier H,BOL101175,2026-03-30,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.38 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500200,Carrier B,BOL100210,2026-03-31,FSC_WRONG_WEEK,540.2,510.6,billed $0.73/mi vs $0.69/mi for ship week 2026-03-23,29.6,DISPUTE: short-pay and request credit
+INV503674,Carrier D,BOL1403674,2026-03-31,NO_MATCHING_BOL,4657.99,0.0,BOL not found in TMS shipments,4657.99,DISPUTE: short-pay and request credit
+INV503239,Carrier F,BOL103432,2026-04-01,FSC_WRONG_WEEK,408.8,386.4,billed $0.73/mi vs $0.69/mi for ship week 2026-03-23,22.4,DISPUTE: short-pay and request credit
+INV503736,Carrier A,BOL103959,2026-04-01,FSC_WRONG_WEEK,106.95,99.2,billed $0.69/mi vs $0.64/mi for ship week 2026-03-16,7.75,DISPUTE: short-pay and request credit
+INV500670,Carrier F,BOL100713,2026-04-03,RATE_OVER_CONTRACT,7217.79,6285.7,billed $3.02/mi vs contract $2.63/mi,932.09,DISPUTE: short-pay and request credit
+INV504394,Carrier D,BOL104651,2026-04-03,FSC_WRONG_WEEK,1100.8,1032.0,billed $0.64/mi vs $0.60/mi for ship week 2026-03-09,68.8,DISPUTE: short-pay and request credit
+INV500912,Carrier A,BOL100970,2026-04-04,DETENTION_UNSUPPORTED,243.75,131.25,"billed 3.25 h vs 1.75 h supported by POD (dwell 3.97 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV504542,Carrier A,BOL104804,2026-04-04,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.23 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV502356,Carrier G,BOL102487,2026-04-05,FSC_WRONG_WEEK,1186.8,1100.8,billed $0.69/mi vs $0.64/mi for ship week 2026-03-16,86.0,DISPUTE: short-pay and request credit
+INV502627D,Carrier F,BOL102775,2026-04-05,DUPLICATE_BILL,5693.5,0.0,BOL already billed on an earlier invoice,5693.5,DISPUTE: short-pay and request credit
+INV503773,Carrier B,BOL104000,2026-04-05,MILES_OVER_LANE,1078.92,976.8,billed 243 mi vs contract lane 220 mi,102.12,DISPUTE: short-pay and request credit
+INV503983,Carrier A,BOL104219,2026-04-06,FSC_WRONG_WEEK,467.19,441.6,billed $0.73/mi vs $0.69/mi for ship week 2026-03-23,25.59,DISPUTE: short-pay and request credit
+INV504158,Carrier F,BOL104404,2026-04-07,FSC_WRONG_WEEK,358.4,336.0,billed $0.64/mi vs $0.60/mi for ship week 2026-03-09,22.4,DISPUTE: short-pay and request credit
+INV504197,Carrier A,BOL104448,2026-04-07,MILES_OVER_LANE,2219.64,2094.0,billed 636 mi vs contract lane 600 mi,125.64,DISPUTE: short-pay and request credit
+INV501017,Carrier C,BOL101086,2026-04-08,FSC_WRONG_WEEK,73.6,69.0,billed $0.64/mi vs $0.60/mi for ship week 2026-03-09,4.6,DISPUTE: short-pay and request credit
+INV505271D,Carrier H,BOL105571,2026-04-08,DUPLICATE_BILL,7311.21,0.0,BOL already billed on an earlier invoice,7311.21,DISPUTE: short-pay and request credit
+INV502300,Carrier G,BOL102430,2026-04-09,RATE_OVER_CONTRACT,4128.0,3887.2,billed $2.40/mi vs contract $2.26/mi,240.8,DISPUTE: short-pay and request credit
+INV503035D,Carrier A,BOL103211,2026-04-09,DUPLICATE_BILL,1770.4,0.0,BOL already billed on an earlier invoice,1770.4,DISPUTE: short-pay and request credit
+INV504026,Carrier E,BOL104264,2026-04-09,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.33 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV500330,Carrier B,BOL100346,2026-04-10,RATE_OVER_CONTRACT,3225.0,2875.0,billed $2.58/mi vs contract $2.30/mi,350.0,DISPUTE: short-pay and request credit
+INV500632,Carrier E,BOL100673,2026-04-10,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.85 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV505858,Carrier C,BOL106186,2026-04-10,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.07 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV501712,Carrier B,BOL101812,2026-04-11,RATE_OVER_CONTRACT,974.6,836.0,billed $4.43/mi vs contract $3.80/mi,138.6,DISPUTE: short-pay and request credit
+INV504898,Carrier A,BOL105179,2026-04-11,MILES_OVER_LANE,533.49,529.35,billed 121 mi vs contract lane 115 mi,4.14,DISPUTE: short-pay and request credit
+INV505305,Carrier B,BOL105606,2026-04-11,FSC_WRONG_WEEK,912.5,862.5,billed $0.73/mi vs $0.69/mi for ship week 2026-03-30,50.0,DISPUTE: short-pay and request credit
+INV500058D,Carrier F,BOL100060,2026-04-12,DUPLICATE_BILL,2070.4,0.0,BOL already billed on an earlier invoice,2070.4,DISPUTE: short-pay and request credit
+INV501388,Carrier F,BOL101475,2026-04-12,RATE_OVER_CONTRACT,2271.8,2138.6,billed $3.07/mi vs contract $2.89/mi,133.2,DISPUTE: short-pay and request credit
+INV503250,Carrier G,BOL103446,2026-04-12,RATE_OVER_CONTRACT,4454.8,3887.2,billed $2.59/mi vs contract $2.26/mi,567.6,DISPUTE: short-pay and request credit
+INV500555,Carrier B,BOL100587,2026-04-13,FSC_WRONG_WEEK,540.2,510.6,billed $0.73/mi vs $0.69/mi for ship week 2026-03-23,29.6,DISPUTE: short-pay and request credit
+INV504588,Carrier C,BOL104851,2026-04-13,FSC_WRONG_WEEK,262.4,246.0,billed $0.64/mi vs $0.60/mi for ship week 2026-03-09,16.4,DISPUTE: short-pay and request credit
+INV500019,Carrier B,BOL100020,2026-04-15,RATE_OVER_CONTRACT,906.4,836.0,billed $4.12/mi vs contract $3.80/mi,70.4,DISPUTE: short-pay and request credit
+INV500823D,Carrier A,BOL100877,2026-04-16,DUPLICATE_BILL,1602.3,0.0,BOL already billed on an earlier invoice,1602.3,DISPUTE: short-pay and request credit
+INV505303,Carrier D,BOL105604,2026-04-17,RATE_OVER_CONTRACT,4059.2,3801.2,billed $2.36/mi vs contract $2.21/mi,258.0,DISPUTE: short-pay and request credit
+INV504418,Carrier B,BOL104676,2026-04-18,RATE_OVER_CONTRACT,2360.6,2168.2,billed $3.19/mi vs contract $2.93/mi,192.4,DISPUTE: short-pay and request credit
+INV503357,Carrier A,BOL103560,2026-04-19,RATE_OVER_CONTRACT,1209.9,1139.6,billed $3.27/mi vs contract $3.08/mi,70.3,DISPUTE: short-pay and request credit
+INV500064,Carrier C,BOL100066,2026-04-20,MILES_OVER_LANE,546.36,533.95,billed 132 mi vs contract lane 115 mi,12.41,DISPUTE: short-pay and request credit
+INV502505,Carrier E,BOL102644,2026-04-20,FSC_WRONG_WEEK,1503.8,1421.4,billed $0.73/mi vs $0.69/mi for ship week 2026-03-23,82.4,DISPUTE: short-pay and request credit
+INV500127D,Carrier E,BOL100132,2026-04-21,DUPLICATE_BILL,7196.0,0.0,BOL already billed on an earlier invoice,7196.0,DISPUTE: short-pay and request credit
+INV500677,Carrier E,BOL100720,2026-04-21,MILES_OVER_LANE,6816.54,6365.4,billed 2206 mi vs contract lane 2060 mi,451.14,DISPUTE: short-pay and request credit
+INV504401,Carrier D,BOL104658,2026-04-21,FSC_WRONG_WEEK,151.8,160.6,billed $0.69/mi vs $0.73/mi for ship week 2026-04-13,-8.8,"UNDERBILLED: pay as billed, expect rebill"
+INV503939,Carrier E,BOL104175,2026-04-22,FSC_WRONG_WEEK,620.5,586.5,billed $0.73/mi vs $0.69/mi for ship week 2026-03-30,34.0,DISPUTE: short-pay and request credit
+INV500470D,Carrier E,BOL100492,2026-04-23,DUPLICATE_BILL,1398.1,0.0,BOL already billed on an earlier invoice,1398.1,DISPUTE: short-pay and request credit
+INV503196,Carrier G,BOL103386,2026-04-23,FSC_WRONG_WEEK,1255.6,1186.8,billed $0.73/mi vs $0.69/mi for ship week 2026-03-30,68.8,DISPUTE: short-pay and request credit
+INV504714,Carrier E,BOL104983,2026-04-23,LUMPER_NO_RECEIPT,257.0,0.0,"lumper billed, no receipt on POD",257.0,DISPUTE: short-pay and request credit
+INV504116,Carrier B,BOL104360,2026-04-24,RATE_OVER_CONTRACT,3212.5,2875.0,billed $2.57/mi vs contract $2.30/mi,337.5,DISPUTE: short-pay and request credit
+INV504631,Carrier B,BOL104896,2026-04-24,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV500239,Carrier G,BOL100253,2026-04-25,FSC_WRONG_WEEK,357.7,338.1,billed $0.73/mi vs $0.69/mi for ship week 2026-03-30,19.6,DISPUTE: short-pay and request credit
+INV500611,Carrier D,BOL100652,2026-04-26,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.10 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV501608,Carrier A,BOL101703,2026-04-26,MILES_OVER_LANE,1477.84,1394.9,billed 392 mi vs contract lane 370 mi,82.94,DISPUTE: short-pay and request credit
+INV502386,Carrier B,BOL102518,2026-04-27,RATE_OVER_CONTRACT,3300.01,2875.0,billed $2.64/mi vs contract $2.30/mi,425.01,DISPUTE: short-pay and request credit
+INV503536,Carrier G,BOL103749,2026-04-27,MILES_OVER_LANE,5606.25,5142.8,billed 1875 mi vs contract lane 1720 mi,463.45,DISPUTE: short-pay and request credit
+INV504416,Carrier H,BOL104673,2026-04-27,LUMPER_NO_RECEIPT,230.0,0.0,"lumper billed, no receipt on POD",230.0,DISPUTE: short-pay and request credit
+INV505444,Carrier F,BOL105751,2026-04-27,RATE_OVER_CONTRACT,6715.9,6285.7,billed $2.81/mi vs contract $2.63/mi,430.2,DISPUTE: short-pay and request credit
+INV504328,Carrier F,BOL104582,2026-04-28,RATE_OVER_CONTRACT,2360.58,2138.6,billed $3.19/mi vs contract $2.89/mi,221.98,DISPUTE: short-pay and request credit
+INV500877,Carrier F,BOL100935,2026-04-29,RATE_OVER_CONTRACT,5280.4,4472.0,billed $3.07/mi vs contract $2.60/mi,808.4,DISPUTE: short-pay and request credit
+INV505498,Carrier B,BOL105807,2026-04-29,RATE_OVER_CONTRACT,3150.0,2875.0,billed $2.52/mi vs contract $2.30/mi,275.0,DISPUTE: short-pay and request credit
+INV504799,Carrier G,BOL105074,2026-04-30,FSC_WRONG_WEEK,1186.8,1255.6,billed $0.69/mi vs $0.73/mi for ship week 2026-04-13,-68.8,"UNDERBILLED: pay as billed, expect rebill"
+INV500156,Carrier F,BOL100165,2026-05-02,MILES_OVER_LANE,6023.99,5658.8,billed 1831 mi vs contract lane 1720 mi,365.19,DISPUTE: short-pay and request credit
+INV501141,Carrier F,BOL101218,2026-05-02,LUMPER_NO_RECEIPT,211.0,0.0,"lumper billed, no receipt on POD",211.0,DISPUTE: short-pay and request credit
+INV502219,Carrier B,BOL102344,2026-05-02,FSC_WRONG_WEEK,160.6,151.8,billed $0.73/mi vs $0.69/mi for ship week 2026-03-30,8.8,DISPUTE: short-pay and request credit
+INV501351,Carrier B,BOL1401351,2026-05-06,NO_MATCHING_BOL,951.75,0.0,BOL not found in TMS shipments,951.75,DISPUTE: short-pay and request credit
+INV505825,Carrier A,BOL106151,2026-05-06,FSC_WRONG_WEEK,357.7,333.2,billed $0.73/mi vs $0.68/mi for ship week 2026-04-27,24.5,DISPUTE: short-pay and request credit
+INV504136D,Carrier H,BOL104381,2026-05-07,DUPLICATE_BILL,6893.82,0.0,BOL already billed on an earlier invoice,6893.82,DISPUTE: short-pay and request credit
+INV500954,Carrier A,BOL101018,2026-05-08,FSC_WRONG_WEEK,255.3,270.1,billed $0.69/mi vs $0.73/mi for ship week 2026-04-13,-14.8,"UNDERBILLED: pay as billed, expect rebill"
+INV504143,Carrier H,BOL104388,2026-05-08,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.35 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505201,Carrier E,BOL105499,2026-05-09,FSC_WRONG_WEEK,278.8,282.9,billed $0.68/mi vs $0.69/mi for ship week 2026-04-20,-4.1,"UNDERBILLED: pay as billed, expect rebill"
+INV503114,Carrier F,BOL103294,2026-05-12,STOP_OFF_OVER,200.0,100.0,billed 2 stops vs 1 in TMS,100.0,DISPUTE: short-pay and request credit
+INV504022,Carrier C,BOL104260,2026-05-13,RATE_OVER_CONTRACT,1336.6,1197.2,billed $3.26/mi vs contract $2.92/mi,139.4,DISPUTE: short-pay and request credit
+INV502870,Carrier B,BOL103030,2026-05-14,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.35 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503556D,Carrier E,BOL103770,2026-05-14,DUPLICATE_BILL,1514.5,0.0,BOL already billed on an earlier invoice,1514.5,DISPUTE: short-pay and request credit
+INV504159,Carrier A,BOL104405,2026-05-14,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503429,Carrier B,BOL103637,2026-05-15,FSC_WRONG_WEEK,558.9,591.3,billed $0.69/mi vs $0.73/mi for ship week 2026-04-13,-32.4,"UNDERBILLED: pay as billed, expect rebill"
+INV503882,Carrier D,BOL104115,2026-05-15,RATE_OVER_CONTRACT,6636.0,5901.3,billed $2.80/mi vs contract $2.49/mi,734.7,DISPUTE: short-pay and request credit
+INV501535,Carrier D,BOL101628,2026-05-16,MILES_OVER_LANE,6127.61,5452.4,billed 1933 mi vs contract lane 1720 mi,675.21,DISPUTE: short-pay and request credit
+INV501947,Carrier F,BOL102054,2026-05-16,LUMPER_NO_RECEIPT,169.0,0.0,"lumper billed, no receipt on POD",169.0,DISPUTE: short-pay and request credit
+INV500361,Carrier B,BOL100377,2026-05-17,RATE_OVER_CONTRACT,2527.2,2203.2,billed $3.12/mi vs contract $2.72/mi,324.0,DISPUTE: short-pay and request credit
+INV501675,Carrier E,BOL101773,2026-05-17,RATE_OVER_CONTRACT,1937.6,1741.6,billed $3.46/mi vs contract $3.11/mi,196.0,DISPUTE: short-pay and request credit
+INV504456,Carrier F,BOL104715,2026-05-17,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.30 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV504859,Carrier A,BOL105138,2026-05-17,LUMPER_NO_RECEIPT,156.0,0.0,"lumper billed, no receipt on POD",156.0,DISPUTE: short-pay and request credit
+INV505063,Carrier E,BOL105354,2026-05-17,LUMPER_NO_RECEIPT,325.0,0.0,"lumper billed, no receipt on POD",325.0,DISPUTE: short-pay and request credit
+INV501604,Carrier G,BOL101699,2026-05-20,LUMPER_NO_RECEIPT,151.0,0.0,"lumper billed, no receipt on POD",151.0,DISPUTE: short-pay and request credit
+INV501294,Carrier H,BOL101379,2026-05-21,FSC_WRONG_WEEK,1448.4,1469.7,billed $0.68/mi vs $0.69/mi for ship week 2026-04-20,-21.3,"UNDERBILLED: pay as billed, expect rebill"
+INV503254,Carrier E,BOL103450,2026-05-22,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.97 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503794,Carrier H,BOL104022,2026-05-23,MILES_OVER_LANE,7118.65,6411.3,billed 2365 mi vs contract lane 2130 mi,707.35,DISPUTE: short-pay and request credit
+INV505279,Carrier F,BOL105580,2026-05-23,RATE_OVER_CONTRACT,2331.0,2138.6,billed $3.15/mi vs contract $2.89/mi,192.4,DISPUTE: short-pay and request credit
+INV501230,Carrier F,BOL101309,2026-05-24,MILES_OVER_LANE,3010.78,2649.2,billed 841 mi vs contract lane 740 mi,361.58,DISPUTE: short-pay and request credit
+INV501879,Carrier D,BOL101984,2026-05-24,RATE_OVER_CONTRACT,2138.6,1998.0,billed $2.89/mi vs contract $2.70/mi,140.6,DISPUTE: short-pay and request credit
+INV502254,Carrier H,BOL102382,2026-05-24,RATE_OVER_CONTRACT,5538.0,4962.9,billed $2.60/mi vs contract $2.33/mi,575.1,DISPUTE: short-pay and request credit
+INV502792,Carrier E,BOL1402792,2026-05-24,NO_MATCHING_BOL,7951.6,0.0,BOL not found in TMS shipments,7951.6,DISPUTE: short-pay and request credit
+INV500284,Carrier H,BOL100300,2026-05-25,MILES_OVER_LANE,509.86,504.75,billed 82 mi vs contract lane 75 mi,5.11,DISPUTE: short-pay and request credit
+INV501805D,Carrier B,BOL101907,2026-05-25,DUPLICATE_BILL,996.6,0.0,BOL already billed on an earlier invoice,996.6,DISPUTE: short-pay and request credit
+INV502091,Carrier E,BOL102207,2026-05-25,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503204,Carrier H,BOL103395,2026-05-25,RATE_OVER_CONTRACT,7113.6,6224.4,billed $2.88/mi vs contract $2.52/mi,889.2,DISPUTE: short-pay and request credit
+INV505603,Carrier C,BOL105916,2026-05-26,FSC_WRONG_WEEK,83.95,78.2,billed $0.73/mi vs $0.68/mi for ship week 2026-04-27,5.75,DISPUTE: short-pay and request credit
+INV503129,Carrier F,BOL103311,2026-05-27,FSC_WRONG_WEEK,1400.8,1421.4,billed $0.68/mi vs $0.69/mi for ship week 2026-04-20,-20.6,"UNDERBILLED: pay as billed, expect rebill"
+INV505230,Carrier B,BOL1405230,2026-05-29,NO_MATCHING_BOL,960.75,0.0,BOL not found in TMS shipments,960.75,DISPUTE: short-pay and request credit
+INV504105,Carrier B,BOL104349,2026-05-30,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.18 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV505554,Carrier A,BOL105865,2026-05-30,LUMPER_NO_RECEIPT,167.0,0.0,"lumper billed, no receipt on POD",167.0,DISPUTE: short-pay and request credit
+INV505561,Carrier F,BOL105872,2026-05-31,FSC_WRONG_WEEK,1462.6,1483.2,billed $0.71/mi vs $0.72/mi for ship week 2026-05-18,-20.6,"UNDERBILLED: pay as billed, expect rebill"
+INV501158,Carrier A,BOL101235,2026-06-01,RATE_OVER_CONTRACT,4420.41,3835.6,billed $2.57/mi vs contract $2.23/mi,584.81,DISPUTE: short-pay and request credit
+INV504366,Carrier H,BOL104621,2026-06-01,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505212,Carrier G,BOL105511,2026-06-01,RATE_OVER_CONTRACT,4403.2,3887.2,billed $2.56/mi vs contract $2.26/mi,516.0,DISPUTE: short-pay and request credit
+INV501010D,Carrier B,BOL101079,2026-06-03,DUPLICATE_BILL,2771.4,0.0,BOL already billed on an earlier invoice,2771.4,DISPUTE: short-pay and request credit
+INV504183,Carrier G,BOL104433,2026-06-04,FSC_WRONG_WEEK,1238.4,1255.6,billed $0.72/mi vs $0.73/mi for ship week 2026-05-11,-17.2,"UNDERBILLED: pay as billed, expect rebill"
+INV501541,Carrier B,BOL101634,2026-06-05,LUMPER_NO_RECEIPT,326.98,0.0,"lumper billed, no receipt on POD",326.98,DISPUTE: short-pay and request credit
+INV500483,Carrier B,BOL100506,2026-06-06,FSC_WRONG_WEEK,900.0,912.5,billed $0.72/mi vs $0.73/mi for ship week 2026-05-04,-12.5,"UNDERBILLED: pay as billed, expect rebill"
+INV502416,Carrier B,BOL102550,2026-06-08,DETENTION_UNSUPPORTED,187.48,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.82 h, 2 h free)",187.48,DISPUTE: short-pay and request credit
+INV503595,Carrier A,BOL103810,2026-06-08,RATE_OVER_CONTRACT,1232.1,1139.6,billed $3.33/mi vs contract $3.08/mi,92.5,DISPUTE: short-pay and request credit
+INV504196,Carrier A,BOL104447,2026-06-08,RATE_OVER_CONTRACT,1785.6,1676.8,billed $2.79/mi vs contract $2.62/mi,108.8,DISPUTE: short-pay and request credit
+INV504475,Carrier B,BOL104734,2026-06-08,MILES_OVER_LANE,4084.44,3787.5,billed 1348 mi vs contract lane 1250 mi,296.94,DISPUTE: short-pay and request credit
+INV502336,Carrier E,BOL102466,2026-06-09,MILES_OVER_LANE,7699.12,6778.2,billed 2692 mi vs contract lane 2370 mi,920.92,DISPUTE: short-pay and request credit
+INV502177,Carrier A,BOL102299,2026-06-10,FSC_WRONG_WEEK,1135.2,1169.6,billed $0.66/mi vs $0.68/mi for ship week 2026-06-01,-34.4,"UNDERBILLED: pay as billed, expect rebill"
+INV500097,Carrier B,BOL100101,2026-06-11,MILES_OVER_LANE,3034.2,2878.6,billed 780 mi vs contract lane 740 mi,155.6,DISPUTE: short-pay and request credit
+INV500406,Carrier F,BOL100426,2026-06-11,RATE_OVER_CONTRACT,7002.7,6285.7,billed $2.93/mi vs contract $2.63/mi,717.0,DISPUTE: short-pay and request credit
+INV502653,Carrier A,BOL102801,2026-06-11,DETENTION_UNSUPPORTED,187.5,75.0,"billed 2.50 h vs 1.00 h supported by POD (dwell 3.03 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV503850,Carrier A,BOL104081,2026-06-11,RATE_OVER_CONTRACT,1894.4,1676.8,billed $2.96/mi vs contract $2.62/mi,217.6,DISPUTE: short-pay and request credit
+INV504004,Carrier D,BOL1404004,2026-06-11,NO_MATCHING_BOL,3060.0,0.0,BOL not found in TMS shipments,3060.0,DISPUTE: short-pay and request credit
+INV504503,Carrier E,BOL104764,2026-06-11,RATE_OVER_CONTRACT,2592.5,2405.5,billed $3.05/mi vs contract $2.83/mi,187.0,DISPUTE: short-pay and request credit
+INV501217,Carrier B,BOL101295,2026-06-12,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.67 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505010,Carrier F,BOL105299,2026-06-12,MILES_OVER_LANE,2305.05,2032.8,billed 635 mi vs contract lane 560 mi,272.25,DISPUTE: short-pay and request credit
+INV503695,Carrier H,BOL103917,2026-06-13,FSC_WRONG_WEEK,1778.4,1803.1,billed $0.72/mi vs $0.73/mi for ship week 2026-05-11,-24.7,"UNDERBILLED: pay as billed, expect rebill"
+INV500654,Carrier D,BOL100695,2026-06-14,FSC_WRONG_WEEK,1706.4,1730.1,billed $0.72/mi vs $0.73/mi for ship week 2026-05-11,-23.7,"UNDERBILLED: pay as billed, expect rebill"
+INV503694,Carrier F,BOL103916,2026-06-15,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 0.52 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV504241,Carrier B,BOL104493,2026-06-15,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.58 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV502512,Carrier A,BOL102651,2026-06-16,DETENTION_UNSUPPORTED,74.99,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.53 h, 2 h free)",74.99,DISPUTE: short-pay and request credit
+INV505332,Carrier C,BOL105633,2026-06-16,FSC_WRONG_WEEK,291.1,295.2,billed $0.71/mi vs $0.72/mi for ship week 2026-05-18,-4.1,"UNDERBILLED: pay as billed, expect rebill"
+INV503151,Carrier A,BOL103334,2026-06-18,RATE_OVER_CONTRACT,1406.3,1288.7,billed $2.87/mi vs contract $2.63/mi,117.6,DISPUTE: short-pay and request credit
+INV504365D,Carrier C,BOL104620,2026-06-18,DUPLICATE_BILL,1488.3,0.0,BOL already billed on an earlier invoice,1488.3,DISPUTE: short-pay and request credit
+INV502876,Carrier A,BOL103036,2026-06-19,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV502129D,Carrier E,BOL102249,2026-06-20,DUPLICATE_BILL,2430.0,0.0,BOL already billed on an earlier invoice,2430.0,DISPUTE: short-pay and request credit
+INV501310,Carrier A,BOL101396,2026-06-21,FSC_WRONG_WEEK,75.9,78.2,billed $0.66/mi vs $0.68/mi for ship week 2026-06-01,-2.3,"UNDERBILLED: pay as billed, expect rebill"
+INV502691,Carrier F,BOL102841,2026-06-21,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.72 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV504951,Carrier F,BOL105237,2026-06-21,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.65 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505193,Carrier E,BOL105491,2026-06-21,RATE_OVER_CONTRACT,2064.0,1806.0,billed $3.44/mi vs contract $3.01/mi,258.0,DISPUTE: short-pay and request credit
+INV501566,Carrier D,BOL101659,2026-06-22,FSC_WRONG_WEEK,1135.2,1169.6,billed $0.66/mi vs $0.68/mi for ship week 2026-06-01,-34.4,"UNDERBILLED: pay as billed, expect rebill"
+INV503501,Carrier D,BOL1403501,2026-06-22,NO_MATCHING_BOL,7465.5,0.0,BOL not found in TMS shipments,7465.5,DISPUTE: short-pay and request credit
+INV500234,Carrier A,BOL100248,2026-06-23,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV501349D,Carrier E,BOL101436,2026-06-23,DUPLICATE_BILL,2238.02,0.0,BOL already billed on an earlier invoice,2238.02,DISPUTE: short-pay and request credit
+INV500785,Carrier A,BOL100837,2026-06-24,FSC_WRONG_WEEK,1032.0,1083.6,billed $0.60/mi vs $0.63/mi for ship week 2026-06-15,-51.6,"UNDERBILLED: pay as billed, expect rebill"
+INV503352,Carrier A,BOL103555,2026-06-25,FSC_WRONG_WEEK,378.0,396.0,billed $0.63/mi vs $0.66/mi for ship week 2026-06-08,-18.0,"UNDERBILLED: pay as billed, expect rebill"
+INV501434,Carrier D,BOL101521,2026-06-26,RATE_OVER_CONTRACT,2249.6,1998.0,billed $3.04/mi vs contract $2.70/mi,251.6,DISPUTE: short-pay and request credit
+INV502455,Carrier E,BOL102592,2026-06-27,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.40 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV503721,Carrier D,BOL103944,2026-06-27,FSC_WRONG_WEEK,149.6,156.2,billed $0.68/mi vs $0.71/mi for ship week 2026-05-25,-6.6,"UNDERBILLED: pay as billed, expect rebill"
+INV503774,Carrier B,BOL104001,2026-06-27,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.07 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV500334,Carrier G,BOL100350,2026-06-28,FSC_WRONG_WEEK,308.7,323.4,billed $0.63/mi vs $0.66/mi for ship week 2026-06-08,-14.7,"UNDERBILLED: pay as billed, expect rebill"
+INV501284,Carrier A,BOL101368,2026-06-28,MILES_OVER_LANE,1870.4,1636.6,billed 560 mi vs contract lane 490 mi,233.8,DISPUTE: short-pay and request credit
+INV501880,Carrier A,BOL101985,2026-06-28,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 0.82 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV505548,Carrier D,BOL1405548,2026-06-28,NO_MATCHING_BOL,1010.8,0.0,BOL not found in TMS shipments,1010.8,DISPUTE: short-pay and request credit
+INV502127,Carrier F,BOL102246,2026-06-29,FSC_WRONG_WEEK,369.6,380.8,billed $0.66/mi vs $0.68/mi for ship week 2026-06-01,-11.2,"UNDERBILLED: pay as billed, expect rebill"
+INV500594,Carrier D,BOL100631,2026-06-30,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.70 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503525,Carrier H,BOL103737,2026-06-30,MILES_OVER_LANE,7274.67,6368.7,billed 2433 mi vs contract lane 2130 mi,905.97,DISPUTE: short-pay and request credit
+INV505238,Carrier A,BOL105537,2026-06-30,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV501307,Carrier A,BOL1401307,2026-07-01,NO_MATCHING_BOL,1605.35,0.0,BOL not found in TMS shipments,1605.35,DISPUTE: short-pay and request credit
+INV502190,Carrier B,BOL102312,2026-07-01,MILES_OVER_LANE,988.29,938.25,billed 237 mi vs contract lane 225 mi,50.04,DISPUTE: short-pay and request credit
+INV505505,Carrier E,BOL105814,2026-07-01,RATE_OVER_CONTRACT,5711.7,5095.5,billed $2.41/mi vs contract $2.15/mi,616.2,DISPUTE: short-pay and request credit
+INV500370,Carrier E,BOL100387,2026-07-03,LUMPER_NO_RECEIPT,285.0,0.0,"lumper billed, no receipt on POD",285.0,DISPUTE: short-pay and request credit
+INV501015D,Carrier E,BOL101084,2026-07-03,DUPLICATE_BILL,6825.6,0.0,BOL already billed on an earlier invoice,6825.6,DISPUTE: short-pay and request credit
+INV502841,Carrier A,BOL102998,2026-07-03,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV504419D,Carrier G,BOL104677,2026-07-03,DUPLICATE_BILL,1837.5,0.0,BOL already billed on an earlier invoice,1837.5,DISPUTE: short-pay and request credit
+INV504851,Carrier H,BOL105130,2026-07-03,RATE_OVER_CONTRACT,7212.4,6224.4,billed $2.92/mi vs contract $2.52/mi,988.0,DISPUTE: short-pay and request credit
+INV502073,Carrier B,BOL102186,2026-07-04,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.88 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV503237D,Carrier H,BOL103430,2026-07-04,DUPLICATE_BILL,6411.3,0.0,BOL already billed on an earlier invoice,6411.3,DISPUTE: short-pay and request credit
+INV503487,Carrier A,BOL103698,2026-07-04,FSC_WRONG_WEEK,88.35,93.0,billed $0.57/mi vs $0.60/mi for ship week 2026-06-22,-4.65,"UNDERBILLED: pay as billed, expect rebill"
+INV503834,Carrier H,BOL104063,2026-07-04,FSC_WRONG_WEEK,1278.0,1341.9,billed $0.60/mi vs $0.63/mi for ship week 2026-06-15,-63.9,"UNDERBILLED: pay as billed, expect rebill"
+INV505158,Carrier A,BOL105453,2026-07-04,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503270,Carrier B,BOL103466,2026-07-06,DETENTION_UNSUPPORTED,300.0,225.0,"billed 4.00 h vs 3.00 h supported by POD (dwell 5.02 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500400,Carrier D,BOL100420,2026-07-07,FSC_WRONG_WEEK,1135.2,1169.6,billed $0.66/mi vs $0.68/mi for ship week 2026-06-01,-34.4,"UNDERBILLED: pay as billed, expect rebill"
+INV503123,Carrier D,BOL103305,2026-07-07,RATE_OVER_CONTRACT,2190.4,1998.0,billed $2.96/mi vs contract $2.70/mi,192.4,DISPUTE: short-pay and request credit
+INV502319,Carrier C,BOL102449,2026-07-08,FSC_WRONG_WEEK,72.45,75.9,billed $0.63/mi vs $0.66/mi for ship week 2026-06-08,-3.45,"UNDERBILLED: pay as billed, expect rebill"
+INV503583,Carrier B,BOL103798,2026-07-09,RATE_OVER_CONTRACT,2693.59,2353.2,billed $3.64/mi vs contract $3.18/mi,340.39,DISPUTE: short-pay and request credit
+INV504706,Carrier E,BOL104975,2026-07-10,MILES_OVER_LANE,1554.8,1385.8,billed 460 mi vs contract lane 410 mi,169.0,DISPUTE: short-pay and request credit
+INV503039,Carrier E,BOL103216,2026-07-11,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.72 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505770,Carrier B,BOL106093,2026-07-11,RATE_OVER_CONTRACT,2678.8,2353.2,billed $3.62/mi vs contract $3.18/mi,325.6,DISPUTE: short-pay and request credit
+INV500554D,Carrier D,BOL100586,2026-07-12,DUPLICATE_BILL,7584.0,0.0,BOL already billed on an earlier invoice,7584.0,DISPUTE: short-pay and request credit
+INV500493,Carrier D,BOL100517,2026-07-13,LUMPER_NO_RECEIPT,286.0,0.0,"lumper billed, no receipt on POD",286.0,DISPUTE: short-pay and request credit
+INV501085,Carrier D,BOL101157,2026-07-13,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.02 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV501402D,Carrier D,BOL101489,2026-07-13,DUPLICATE_BILL,2486.4,0.0,BOL already billed on an earlier invoice,2486.4,DISPUTE: short-pay and request credit
+INV505533,Carrier G,BOL105844,2026-07-13,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.92 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV501007,Carrier E,BOL101076,2026-07-14,FSC_WRONG_WEEK,1350.9,1422.0,billed $0.57/mi vs $0.60/mi for ship week 2026-06-22,-71.1,"UNDERBILLED: pay as billed, expect rebill"
+INV504013,Carrier D,BOL104251,2026-07-15,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.88 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV504679,Carrier F,BOL104945,2026-07-15,RATE_OVER_CONTRACT,7409.0,6285.7,billed $3.10/mi vs contract $2.63/mi,1123.3,DISPUTE: short-pay and request credit
+INV504467,Carrier H,BOL104726,2026-07-16,FSC_WRONG_WEEK,45.0,47.25,billed $0.60/mi vs $0.63/mi for ship week 2026-06-15,-2.25,"UNDERBILLED: pay as billed, expect rebill"
+INV501424,Carrier C,BOL101511,2026-07-18,RATE_OVER_CONTRACT,1320.2,1197.2,billed $3.22/mi vs contract $2.92/mi,123.0,DISPUTE: short-pay and request credit
+INV503900,Carrier H,BOL104133,2026-07-18,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.32 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV502143D,Carrier A,BOL102264,2026-07-19,DUPLICATE_BILL,1391.2,0.0,BOL already billed on an earlier invoice,1391.2,DISPUTE: short-pay and request credit
+INV500271,Carrier B,BOL100286,2026-07-20,FSC_WRONG_WEEK,135.0,141.75,billed $0.60/mi vs $0.63/mi for ship week 2026-06-15,-6.75,"UNDERBILLED: pay as billed, expect rebill"
+INV500517D,Carrier A,BOL100543,2026-07-20,DUPLICATE_BILL,622.43,0.0,BOL already billed on an earlier invoice,622.43,DISPUTE: short-pay and request credit
+INV500339D,Carrier H,BOL100355,2026-07-21,DUPLICATE_BILL,6411.3,0.0,BOL already billed on an earlier invoice,6411.3,DISPUTE: short-pay and request credit
+INV501033,Carrier A,BOL101102,2026-07-22,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503274,Carrier E,BOL103470,2026-07-23,RATE_OVER_CONTRACT,1193.1,1115.2,billed $2.91/mi vs contract $2.72/mi,77.9,DISPUTE: short-pay and request credit
+INV502790,Carrier F,BOL102945,2026-07-24,LUMPER_NO_RECEIPT,265.0,0.0,"lumper billed, no receipt on POD",265.0,DISPUTE: short-pay and request credit
+INV503520,Carrier H,BOL103731,2026-07-24,FSC_WRONG_WEEK,1171.5,1214.1,billed $0.55/mi vs $0.57/mi for ship week 2026-06-29,-42.6,"UNDERBILLED: pay as billed, expect rebill"
+INV501982,Carrier F,BOL102093,2026-07-25,RATE_OVER_CONTRACT,1792.0,1624.0,billed $3.20/mi vs contract $2.90/mi,168.0,DISPUTE: short-pay and request credit
+INV501993,Carrier D,BOL102104,2026-07-27,MILES_OVER_LANE,952.4,895.4,billed 234 mi vs contract lane 220 mi,57.0,DISPUTE: short-pay and request credit
+INV502333,Carrier F,BOL102463,2026-07-27,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.70 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV503326,Carrier H,BOL103526,2026-07-27,STOP_OFF_OVER,300.0,200.0,billed 3 stops vs 2 in TMS,100.0,DISPUTE: short-pay and request credit
+INV500808D,Carrier G,BOL100862,2026-07-28,DUPLICATE_BILL,1783.6,0.0,BOL already billed on an earlier invoice,1783.6,DISPUTE: short-pay and request credit
+INV500684,Carrier H,BOL100727,2026-07-29,RATE_OVER_CONTRACT,6669.0,6224.4,billed $2.70/mi vs contract $2.52/mi,444.6,DISPUTE: short-pay and request credit
+INV500943,Carrier A,BOL101006,2026-07-29,MILES_OVER_LANE,519.85,513.25,billed 127 mi vs contract lane 115 mi,6.6,DISPUTE: short-pay and request credit
+INV502322,Carrier B,BOL102452,2026-07-29,MILES_OVER_LANE,4066.23,3612.5,billed 1407 mi vs contract lane 1250 mi,453.73,DISPUTE: short-pay and request credit
+INV503728,Carrier D,BOL103951,2026-07-29,LUMPER_NO_RECEIPT,166.0,0.0,"lumper billed, no receipt on POD",166.0,DISPUTE: short-pay and request credit
+INV505423,Carrier B,BOL105730,2026-07-29,RATE_OVER_CONTRACT,2382.8,2168.2,billed $3.22/mi vs contract $2.93/mi,214.6,DISPUTE: short-pay and request credit
+INV501844,Carrier E,BOL101948,2026-07-30,MILES_OVER_LANE,2377.14,2148.0,billed 664 mi vs contract lane 600 mi,229.14,DISPUTE: short-pay and request credit
+INV504097,Carrier B,BOL104341,2026-07-30,FSC_WRONG_WEEK,481.0,436.6,billed $0.65/mi vs $0.59/mi for ship week 2026-07-13,44.4,DISPUTE: short-pay and request credit
+INV504496,Carrier E,BOL104756,2026-07-30,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.58 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV504732,Carrier G,BOL105001,2026-07-30,FSC_WRONG_WEEK,333.2,318.5,billed $0.68/mi vs $0.65/mi for ship week 2026-07-20,14.7,DISPUTE: short-pay and request credit
+INV500068D,Carrier C,BOL100071,2026-07-31,DUPLICATE_BILL,1443.2,0.0,BOL already billed on an earlier invoice,1443.2,DISPUTE: short-pay and request credit
+INV503532,Carrier A,BOL103745,2026-07-31,FSC_WRONG_WEEK,100.75,91.45,billed $0.65/mi vs $0.59/mi for ship week 2026-07-13,9.3,DISPUTE: short-pay and request credit
+INV503567,Carrier G,BOL103781,2026-07-31,MILES_OVER_LANE,5555.37,4833.2,billed 1977 mi vs contract lane 1720 mi,722.17,DISPUTE: short-pay and request credit
+INV503780,Carrier A,BOL104007,2026-08-01,RATE_OVER_CONTRACT,1842.02,1680.0,billed $3.07/mi vs contract $2.80/mi,162.02,DISPUTE: short-pay and request credit
+INV505116,Carrier H,BOL105410,2026-08-01,DETENTION_UNSUPPORTED,74.98,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.97 h, 2 h free)",74.98,DISPUTE: short-pay and request credit
+INV505251,Carrier B,BOL105551,2026-08-01,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.43 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505490,Carrier F,BOL105799,2026-08-01,MILES_OVER_LANE,2097.6,1932.0,billed 608 mi vs contract lane 560 mi,165.6,DISPUTE: short-pay and request credit
+INV503515,Carrier A,BOL103726,2026-08-03,MILES_OVER_LANE,1843.36,1709.4,billed 399 mi vs contract lane 370 mi,133.96,DISPUTE: short-pay and request credit
+INV502911,Carrier A,BOL103072,2026-08-04,FSC_WRONG_WEEK,269.5,279.3,billed $0.55/mi vs $0.57/mi for ship week 2026-06-29,-9.8,"UNDERBILLED: pay as billed, expect rebill"
+INV502501,Carrier B,BOL102640,2026-08-05,FSC_WRONG_WEEK,436.6,407.0,billed $0.59/mi vs $0.55/mi for ship week 2026-07-06,29.6,DISPUTE: short-pay and request credit
+INV501677,Carrier D,BOL101775,2026-08-06,FSC_WRONG_WEEK,129.8,121.0,billed $0.59/mi vs $0.55/mi for ship week 2026-07-06,8.8,DISPUTE: short-pay and request credit
+INV501862D,Carrier A,BOL101966,2026-08-06,DUPLICATE_BILL,1489.17,0.0,BOL already billed on an earlier invoice,1489.17,DISPUTE: short-pay and request credit
+INV505555,Carrier B,BOL105866,2026-08-06,FSC_WRONG_WEEK,481.0,436.6,billed $0.65/mi vs $0.59/mi for ship week 2026-07-13,44.4,DISPUTE: short-pay and request credit
+INV500204,Carrier B,BOL100214,2026-08-07,RATE_OVER_CONTRACT,2397.6,2203.2,billed $2.96/mi vs contract $2.72/mi,194.4,DISPUTE: short-pay and request credit
+INV505374,Carrier F,BOL105677,2026-08-07,RATE_OVER_CONTRACT,2456.8,2138.6,billed $3.32/mi vs contract $2.89/mi,318.2,DISPUTE: short-pay and request credit
+INV500596,Carrier A,BOL100633,2026-08-09,RATE_OVER_CONTRACT,1435.7,1288.7,billed $2.93/mi vs contract $2.63/mi,147.0,DISPUTE: short-pay and request credit
+INV505239D,Carrier F,BOL105538,2026-08-09,DUPLICATE_BILL,5841.85,0.0,BOL already billed on an earlier invoice,5841.85,DISPUTE: short-pay and request credit
+INV504395,Carrier B,BOL1404395,2026-08-10,NO_MATCHING_BOL,2718.6,0.0,BOL not found in TMS shipments,2718.6,DISPUTE: short-pay and request credit
+INV504263,Carrier A,BOL1404263,2026-08-11,NO_MATCHING_BOL,624.75,0.0,BOL not found in TMS shipments,624.75,DISPUTE: short-pay and request credit
+INV501391,Carrier E,BOL101478,2026-08-13,RATE_OVER_CONTRACT,2575.52,2405.5,billed $3.03/mi vs contract $2.83/mi,170.02,DISPUTE: short-pay and request credit
+INV505157,Carrier E,BOL105452,2026-08-13,MILES_OVER_LANE,7428.14,6493.8,billed 2711 mi vs contract lane 2370 mi,934.34,DISPUTE: short-pay and request credit
+INV500392,Carrier E,BOL100411,2026-08-14,LUMPER_NO_RECEIPT,237.0,0.0,"lumper billed, no receipt on POD",237.0,DISPUTE: short-pay and request credit
+INV503131,Carrier B,BOL103313,2026-08-14,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505632,Carrier A,BOL105948,2026-08-14,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.82 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV502688,Carrier A,BOL102838,2026-08-15,STOP_OFF_OVER,200.0,100.0,billed 2 stops vs 1 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505552,Carrier A,BOL105863,2026-08-15,FSC_WRONG_WEEK,103.85,105.4,billed $0.67/mi vs $0.68/mi for ship week 2026-07-27,-1.55,"UNDERBILLED: pay as billed, expect rebill"
+INV501146,Carrier A,BOL101223,2026-08-16,FSC_WRONG_WEEK,428.8,435.2,billed $0.67/mi vs $0.68/mi for ship week 2026-08-03,-6.4,"UNDERBILLED: pay as billed, expect rebill"
+INV500870,Carrier E,BOL100925,2026-08-17,FSC_WRONG_WEEK,380.8,364.0,billed $0.68/mi vs $0.65/mi for ship week 2026-07-20,16.8,DISPUTE: short-pay and request credit
+INV501153,Carrier B,BOL101230,2026-08-17,FSC_WRONG_WEEK,149.6,143.0,billed $0.68/mi vs $0.65/mi for ship week 2026-07-20,6.6,DISPUTE: short-pay and request credit
+INV502492,Carrier B,BOL102630,2026-08-17,FSC_WRONG_WEEK,495.81,503.2,billed $0.67/mi vs $0.68/mi for ship week 2026-08-03,-7.39,"UNDERBILLED: pay as billed, expect rebill"
+INV504970D,Carrier F,BOL105257,2026-08-18,DUPLICATE_BILL,7700.2,0.0,BOL already billed on an earlier invoice,7700.2,DISPUTE: short-pay and request credit
+INV504448,Carrier F,BOL104707,2026-08-19,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.67 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV504943,Carrier H,BOL105229,2026-08-19,RATE_OVER_CONTRACT,5474.1,4962.9,billed $2.57/mi vs contract $2.33/mi,511.2,DISPUTE: short-pay and request credit
+INV500798,Carrier D,BOL100850,2026-08-20,RATE_OVER_CONTRACT,4386.0,3801.2,billed $2.55/mi vs contract $2.21/mi,584.8,DISPUTE: short-pay and request credit
+INV500674,Carrier H,BOL100717,2026-08-22,RATE_OVER_CONTRACT,6693.7,6224.4,billed $2.71/mi vs contract $2.52/mi,469.3,DISPUTE: short-pay and request credit
+INV500516,Carrier E,BOL100542,2026-08-24,LUMPER_NO_RECEIPT,206.0,0.0,"lumper billed, no receipt on POD",206.0,DISPUTE: short-pay and request credit
+INV502557,Carrier D,BOL102699,2026-08-24,FSC_WRONG_WEEK,495.8,503.2,billed $0.67/mi vs $0.68/mi for ship week 2026-08-03,-7.4,"UNDERBILLED: pay as billed, expect rebill"
+INV500631,Carrier D,BOL100672,2026-08-25,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV502079,Carrier E,BOL102195,2026-08-25,FSC_WRONG_WEEK,1400.8,1339.0,billed $0.68/mi vs $0.65/mi for ship week 2026-07-20,61.8,DISPUTE: short-pay and request credit
+INV502199,Carrier C,BOL102323,2026-08-25,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.67 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500123,Carrier F,BOL100128,2026-08-26,FSC_WRONG_WEEK,495.78,503.2,billed $0.67/mi vs $0.68/mi for ship week 2026-07-27,-7.42,"UNDERBILLED: pay as billed, expect rebill"
+INV503325,Carrier B,BOL103525,2026-08-26,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV500087,Carrier B,BOL100091,2026-08-27,FSC_WRONG_WEEK,591.3,567.0,billed $0.73/mi vs $0.70/mi for ship week 2026-08-17,24.3,DISPUTE: short-pay and request credit
+INV501708,Carrier A,BOL101807,2026-08-27,LUMPER_NO_RECEIPT,259.0,0.0,"lumper billed, no receipt on POD",259.0,DISPUTE: short-pay and request credit
+INV503154,Carrier B,BOL103337,2026-08-27,MILES_OVER_LANE,1021.83,954.0,billed 241 mi vs contract lane 225 mi,67.83,DISPUTE: short-pay and request credit
+INV502832,Carrier E,BOL102989,2026-08-28,RATE_OVER_CONTRACT,5479.6,4861.6,billed $2.66/mi vs contract $2.36/mi,618.0,DISPUTE: short-pay and request credit
+INV502122,Carrier H,BOL102241,2026-08-30,RATE_OVER_CONTRACT,5388.9,4962.9,billed $2.53/mi vs contract $2.33/mi,426.0,DISPUTE: short-pay and request credit
+INV505167,Carrier G,BOL105463,2026-08-30,LUMPER_NO_RECEIPT,315.0,0.0,"lumper billed, no receipt on POD",315.0,DISPUTE: short-pay and request credit
+INV500059,Carrier H,BOL1400059,2026-08-31,NO_MATCHING_BOL,7904.0,0.0,BOL not found in TMS shipments,7904.0,DISPUTE: short-pay and request credit
+INV501653,Carrier E,BOL101749,2026-08-31,MILES_OVER_LANE,3159.01,2983.5,billed 900 mi vs contract lane 850 mi,175.51,DISPUTE: short-pay and request credit
+INV503588,Carrier F,BOL103803,2026-09-01,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.98 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV502502,Carrier D,BOL102641,2026-09-02,RATE_OVER_CONTRACT,888.8,765.6,billed $4.04/mi vs contract $3.48/mi,123.2,DISPUTE: short-pay and request credit
+INV500979,Carrier B,BOL101045,2026-09-03,MILES_OVER_LANE,1031.45,947.25,billed 245 mi vs contract lane 225 mi,84.2,DISPUTE: short-pay and request credit
+INV505736,Carrier E,BOL106054,2026-09-03,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV502214D,Carrier F,BOL102338,2026-09-04,DUPLICATE_BILL,2641.8,0.0,BOL already billed on an earlier invoice,2641.8,DISPUTE: short-pay and request credit
+INV501231,Carrier E,BOL101310,2026-09-05,LUMPER_NO_RECEIPT,313.0,0.0,"lumper billed, no receipt on POD",313.0,DISPUTE: short-pay and request credit
+INV501670,Carrier H,BOL101768,2026-09-05,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.68 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV500210,Carrier H,BOL100221,2026-09-06,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.67 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV504546,Carrier A,BOL104808,2026-09-07,RATE_OVER_CONTRACT,571.95,494.45,billed $3.69/mi vs contract $3.19/mi,77.5,DISPUTE: short-pay and request credit
+INV503382,Carrier G,BOL103586,2026-09-09,RATE_OVER_CONTRACT,1759.1,1514.1,billed $3.59/mi vs contract $3.09/mi,245.0,DISPUTE: short-pay and request credit
+INV502058,Carrier D,BOL102171,2026-09-10,FSC_WRONG_WEEK,612.0,620.5,billed $0.72/mi vs $0.73/mi for ship week 2026-08-24,-8.5,"UNDERBILLED: pay as billed, expect rebill"
+INV500884,Carrier F,BOL100942,2026-09-11,STOP_OFF_OVER,300.0,200.0,billed 3 stops vs 2 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505536,Carrier F,BOL105847,2026-09-11,DETENTION_UNSUPPORTED,300.0,225.0,"billed 4.00 h vs 3.00 h supported by POD (dwell 5.23 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500422,Carrier F,BOL100442,2026-09-12,RATE_OVER_CONTRACT,6907.1,6285.7,billed $2.89/mi vs contract $2.63/mi,621.4,DISPUTE: short-pay and request credit
+INV502547D,Carrier D,BOL102689,2026-09-12,DUPLICATE_BILL,4953.6,0.0,BOL already billed on an earlier invoice,4953.6,DISPUTE: short-pay and request credit
+INV504655D,Carrier E,BOL104921,2026-09-13,DUPLICATE_BILL,2958.0,0.0,BOL already billed on an earlier invoice,2958.0,DISPUTE: short-pay and request credit
+INV505672D,Carrier C,BOL105988,2026-09-13,DUPLICATE_BILL,1476.0,0.0,BOL already billed on an earlier invoice,1476.0,DISPUTE: short-pay and request credit
+INV505577,Carrier B,BOL105889,2026-09-14,LUMPER_NO_RECEIPT,227.0,0.0,"lumper billed, no receipt on POD",227.0,DISPUTE: short-pay and request credit
+INV504771,Carrier A,BOL105041,2026-09-16,FSC_WRONG_WEEK,1444.8,1358.8,billed $0.84/mi vs $0.79/mi for ship week 2026-09-07,86.0,DISPUTE: short-pay and request credit
+INV502041,Carrier A,BOL102153,2026-09-17,FSC_WRONG_WEEK,352.8,357.7,billed $0.72/mi vs $0.73/mi for ship week 2026-08-24,-4.9,"UNDERBILLED: pay as billed, expect rebill"
+INV503550,Carrier F,BOL103764,2026-09-17,FSC_WRONG_WEEK,1673.0,1601.3,billed $0.70/mi vs $0.67/mi for ship week 2026-08-10,71.7,DISPUTE: short-pay and request credit
+INV504343,Carrier D,BOL104598,2026-09-17,RATE_OVER_CONTRACT,2175.6,1998.0,billed $2.94/mi vs contract $2.70/mi,177.6,DISPUTE: short-pay and request credit
+INV503506D,Carrier E,BOL103717,2026-09-18,DUPLICATE_BILL,1593.98,0.0,BOL already billed on an earlier invoice,1593.98,DISPUTE: short-pay and request credit
+INV501716,Carrier F,BOL101816,2026-09-19,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.78 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500122,Carrier E,BOL100127,2026-09-20,MILES_OVER_LANE,3352.12,3077.0,billed 926 mi vs contract lane 850 mi,275.12,DISPUTE: short-pay and request credit
+INV501155,Carrier D,BOL101232,2026-09-20,MILES_OVER_LANE,1269.85,1199.0,billed 233 mi vs contract lane 220 mi,70.85,DISPUTE: short-pay and request credit
+INV501721,Carrier A,BOL101821,2026-09-20,FSC_WRONG_WEEK,111.6,113.15,billed $0.72/mi vs $0.73/mi for ship week 2026-08-24,-1.55,"UNDERBILLED: pay as billed, expect rebill"
+INV501921,Carrier C,BOL102027,2026-09-20,RATE_OVER_CONTRACT,1357.1,1197.2,billed $3.31/mi vs contract $2.92/mi,159.9,DISPUTE: short-pay and request credit
+INV502838,Carrier A,BOL102995,2026-09-20,FSC_WRONG_WEEK,122.45,111.6,billed $0.79/mi vs $0.72/mi for ship week 2026-08-31,10.85,DISPUTE: short-pay and request credit
+INV503899,Carrier A,BOL104132,2026-09-20,RATE_OVER_CONTRACT,533.2,494.45,billed $3.44/mi vs contract $3.19/mi,38.75,DISPUTE: short-pay and request credit
+INV500829,Carrier C,BOL100883,2026-09-21,FSC_WRONG_WEEK,82.8,83.95,billed $0.72/mi vs $0.73/mi for ship week 2026-08-24,-1.15,"UNDERBILLED: pay as billed, expect rebill"
+INV502654,Carrier B,BOL102802,2026-09-21,DETENTION_UNSUPPORTED,225.0,75.0,"billed 3.00 h vs 1.00 h supported by POD (dwell 3.00 h, 2 h free)",150.0,DISPUTE: short-pay and request credit
+INV505071,Carrier F,BOL1405071,2026-09-21,NO_MATCHING_BOL,5710.4,0.0,BOL not found in TMS shipments,5710.4,DISPUTE: short-pay and request credit
+INV505841D,Carrier A,BOL106168,2026-09-21,DUPLICATE_BILL,5222.45,0.0,BOL already billed on an earlier invoice,5222.45,DISPUTE: short-pay and request credit
+INV502860,Carrier A,BOL103018,2026-09-22,RATE_OVER_CONTRACT,1792.0,1676.8,billed $2.80/mi vs contract $2.62/mi,115.2,DISPUTE: short-pay and request credit
+INV504875,Carrier F,BOL105155,2026-09-23,FSC_WRONG_WEEK,621.6,584.6,billed $0.84/mi vs $0.79/mi for ship week 2026-09-07,37.0,DISPUTE: short-pay and request credit
+INV501961,Carrier F,BOL102069,2026-09-24,RATE_OVER_CONTRACT,5191.2,4449.6,billed $2.52/mi vs contract $2.16/mi,741.6,DISPUTE: short-pay and request credit
+INV505867,Carrier B,BOL106196,2026-09-24,RATE_OVER_CONTRACT,3087.5,2875.0,billed $2.47/mi vs contract $2.30/mi,212.5,DISPUTE: short-pay and request credit
+INV501658,Carrier B,BOL101755,2026-09-25,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.58 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV503662,Carrier F,BOL103882,2026-09-25,RATE_OVER_CONTRACT,4747.2,4472.0,billed $2.76/mi vs contract $2.60/mi,275.2,DISPUTE: short-pay and request credit
+INV504609,Carrier A,BOL104873,2026-09-25,FSC_WRONG_WEEK,460.8,467.2,billed $0.72/mi vs $0.73/mi for ship week 2026-08-24,-6.4,"UNDERBILLED: pay as billed, expect rebill"
+INV501229D,Carrier B,BOL101308,2026-09-26,DUPLICATE_BILL,4118.5,0.0,BOL already billed on an earlier invoice,4118.5,DISPUTE: short-pay and request credit
+INV503704,Carrier B,BOL103926,2026-09-26,RATE_OVER_CONTRACT,2479.0,2168.2,billed $3.35/mi vs contract $2.93/mi,310.8,DISPUTE: short-pay and request credit
+INV505082,Carrier D,BOL105375,2026-09-27,MILES_OVER_LANE,3272.4,3060.0,billed 909 mi vs contract lane 850 mi,212.4,DISPUTE: short-pay and request credit
+INV503600,Carrier E,BOL103816,2026-09-28,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.92 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV504383,Carrier E,BOL104640,2026-09-29,FSC_WRONG_WEEK,344.4,323.9,billed $0.84/mi vs $0.79/mi for ship week 2026-09-07,20.5,DISPUTE: short-pay and request credit
+INV502590,Carrier F,BOL102735,2026-10-01,FSC_WRONG_WEEK,2007.6,1888.1,billed $0.84/mi vs $0.79/mi for ship week 2026-09-07,119.5,DISPUTE: short-pay and request credit
+INV504610,Carrier A,BOL104874,2026-10-01,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.63 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV504640,Carrier E,BOL104905,2026-10-01,RATE_OVER_CONTRACT,1279.2,1115.2,billed $3.12/mi vs contract $2.72/mi,164.0,DISPUTE: short-pay and request credit
+INV500327,Carrier F,BOL100343,2026-10-03,FSC_WRONG_WEEK,1444.8,1358.8,billed $0.84/mi vs $0.79/mi for ship week 2026-09-07,86.0,DISPUTE: short-pay and request credit
+INV503322,Carrier A,BOL103522,2026-10-03,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.40 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV504979,Carrier G,BOL105267,2026-10-03,RATE_OVER_CONTRACT,4282.8,3887.2,billed $2.49/mi vs contract $2.26/mi,395.6,DISPUTE: short-pay and request credit
+INV500321,Carrier F,BOL100337,2026-10-04,RATE_OVER_CONTRACT,1764.0,1624.0,billed $3.15/mi vs contract $2.90/mi,140.0,DISPUTE: short-pay and request credit
+INV501631,Carrier F,BOL101726,2026-10-04,FSC_WRONG_WEEK,1513.6,1444.8,billed $0.88/mi vs $0.84/mi for ship week 2026-09-14,68.8,DISPUTE: short-pay and request credit
+INV504115,Carrier E,BOL104359,2026-10-05,FSC_WRONG_WEEK,2085.6,1990.8,billed $0.88/mi vs $0.84/mi for ship week 2026-09-14,94.8,DISPUTE: short-pay and request credit
+INV505247,Carrier E,BOL105547,2026-10-05,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.53 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV501884,Carrier F,BOL101989,2026-10-06,FSC_WRONG_WEEK,1689.2,1771.6,billed $0.82/mi vs $0.86/mi for ship week 2026-09-28,-82.4,"UNDERBILLED: pay as billed, expect rebill"
+INV502847,Carrier E,BOL103004,2026-10-06,FSC_WRONG_WEEK,516.0,528.0,billed $0.86/mi vs $0.88/mi for ship week 2026-09-21,-12.0,"UNDERBILLED: pay as billed, expect rebill"
+INV500575,Carrier D,BOL100609,2026-10-07,RATE_OVER_CONTRACT,825.0,765.6,billed $3.75/mi vs contract $3.48/mi,59.4,DISPUTE: short-pay and request credit
+INV501428,Carrier D,BOL101515,2026-10-07,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.17 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV503252,Carrier F,BOL103448,2026-10-07,LUMPER_NO_RECEIPT,159.0,0.0,"lumper billed, no receipt on POD",159.0,DISPUTE: short-pay and request credit
+INV502862D,Carrier D,BOL103020,2026-10-08,DUPLICATE_BILL,5139.6,0.0,BOL already billed on an earlier invoice,5139.6,DISPUTE: short-pay and request credit
+INV503604,Carrier F,BOL103820,2026-10-08,DETENTION_UNSUPPORTED,450.0,300.0,"billed 6.00 h vs 4.00 h supported by POD (dwell 6.15 h, 2 h free)",150.0,DISPUTE: short-pay and request credit
+INV505783D,Carrier D,BOL106106,2026-10-08,DUPLICATE_BILL,1026.2,0.0,BOL already billed on an earlier invoice,1026.2,DISPUTE: short-pay and request credit
+INV500894,Carrier F,BOL100952,2026-10-10,FSC_WRONG_WEEK,1410.4,1479.2,billed $0.82/mi vs $0.86/mi for ship week 2026-09-28,-68.8,"UNDERBILLED: pay as billed, expect rebill"
+INV503955,Carrier E,BOL1403955,2026-10-11,NO_MATCHING_BOL,2322.0,0.0,BOL not found in TMS shipments,2322.0,DISPUTE: short-pay and request credit
+INV502984D,Carrier B,BOL103152,2026-10-12,DUPLICATE_BILL,1020.8,0.0,BOL already billed on an earlier invoice,1020.8,DISPUTE: short-pay and request credit
+INV504111,Carrier E,BOL104355,2026-10-13,LUMPER_NO_RECEIPT,295.0,0.0,"lumper billed, no receipt on POD",295.0,DISPUTE: short-pay and request credit
+INV501666,Carrier A,BOL101764,2026-10-16,RATE_OVER_CONTRACT,4403.2,3835.6,billed $2.56/mi vs contract $2.23/mi,567.6,DISPUTE: short-pay and request credit
+INV501835,Carrier C,BOL101939,2026-10-16,FSC_WRONG_WEEK,101.2,96.6,billed $0.88/mi vs $0.84/mi for ship week 2026-09-14,4.6,DISPUTE: short-pay and request credit
+INV505668,Carrier B,BOL105984,2026-10-17,FSC_WRONG_WEEK,696.6,712.8,billed $0.86/mi vs $0.88/mi for ship week 2026-09-21,-16.2,"UNDERBILLED: pay as billed, expect rebill"
+INV501948D,Carrier B,BOL102055,2026-10-18,DUPLICATE_BILL,1020.8,0.0,BOL already billed on an earlier invoice,1020.8,DISPUTE: short-pay and request credit
+INV502884,Carrier E,BOL103044,2026-10-18,FSC_WRONG_WEEK,344.4,336.2,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,8.2,DISPUTE: short-pay and request credit
+INV503414,Carrier G,BOL103620,2026-10-20,LUMPER_NO_RECEIPT,255.0,0.0,"lumper billed, no receipt on POD",255.0,DISPUTE: short-pay and request credit
+INV505108,Carrier A,BOL105402,2026-10-20,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV504642D,Carrier B,BOL104907,2026-10-21,DUPLICATE_BILL,3109.05,0.0,BOL already billed on an earlier invoice,3109.05,DISPUTE: short-pay and request credit
+INV504805,Carrier B,BOL105080,2026-10-21,RATE_OVER_CONTRACT,927.0,796.5,billed $4.12/mi vs contract $3.54/mi,130.5,DISPUTE: short-pay and request credit
+INV505121,Carrier A,BOL105415,2026-10-21,RATE_OVER_CONTRACT,1868.8,1676.8,billed $2.92/mi vs contract $2.62/mi,192.0,DISPUTE: short-pay and request credit
+INV505233,Carrier F,BOL105532,2026-10-21,RATE_OVER_CONTRACT,1747.2,1624.0,billed $3.12/mi vs contract $2.90/mi,123.2,DISPUTE: short-pay and request credit
+INV501681D,Carrier E,BOL101779,2026-10-22,DUPLICATE_BILL,6592.0,0.0,BOL already billed on an earlier invoice,6592.0,DISPUTE: short-pay and request credit
+INV500454,Carrier F,BOL100476,2026-10-23,RATE_OVER_CONTRACT,2427.2,2138.6,billed $3.28/mi vs contract $2.89/mi,288.6,DISPUTE: short-pay and request credit
+INV500840,Carrier A,BOL100895,2026-10-23,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV503408,Carrier B,BOL103614,2026-10-24,FSC_WRONG_WEEK,696.6,712.8,billed $0.86/mi vs $0.88/mi for ship week 2026-09-21,-16.2,"UNDERBILLED: pay as billed, expect rebill"
+INV504737,Carrier A,BOL105006,2026-10-24,FSC_WRONG_WEEK,133.3,136.4,billed $0.86/mi vs $0.88/mi for ship week 2026-09-21,-3.1,"UNDERBILLED: pay as billed, expect rebill"
+INV500461,Carrier B,BOL100483,2026-10-26,FSC_WRONG_WEEK,184.79,180.4,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,4.39,DISPUTE: short-pay and request credit
+INV500940,Carrier C,BOL101003,2026-10-26,FSC_WRONG_WEEK,344.4,336.2,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,8.2,DISPUTE: short-pay and request credit
+INV503864,Carrier B,BOL104096,2026-10-27,RATE_OVER_CONTRACT,2494.8,2203.2,billed $3.08/mi vs contract $2.72/mi,291.6,DISPUTE: short-pay and request credit
+INV500383,Carrier H,BOL100400,2026-10-28,FSC_WRONG_WEEK,2074.8,2025.4,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,49.4,DISPUTE: short-pay and request credit
+INV504893,Carrier E,BOL105174,2026-10-28,RATE_OVER_CONTRACT,2584.0,2405.5,billed $3.04/mi vs contract $2.83/mi,178.5,DISPUTE: short-pay and request credit
+INV502227,Carrier B,BOL102353,2026-10-29,RATE_OVER_CONTRACT,3125.0,2875.0,billed $2.50/mi vs contract $2.30/mi,250.0,DISPUTE: short-pay and request credit
+INV503645D,Carrier B,BOL103864,2026-10-30,DUPLICATE_BILL,2867.4,0.0,BOL already billed on an earlier invoice,2867.4,DISPUTE: short-pay and request credit
+INV500452,Carrier H,BOL100474,2026-10-31,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV502205D,Carrier E,BOL102329,2026-10-31,DUPLICATE_BILL,3616.0,0.0,BOL already billed on an earlier invoice,3616.0,DISPUTE: short-pay and request credit
+INV502684D,Carrier F,BOL102834,2026-11-01,DUPLICATE_BILL,6138.8,0.0,BOL already billed on an earlier invoice,6138.8,DISPUTE: short-pay and request credit
+INV502469,Carrier A,BOL102607,2026-11-02,FSC_WRONG_WEEK,411.6,401.8,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,9.8,DISPUTE: short-pay and request credit
+INV503432,Carrier G,BOL103640,2026-11-03,RATE_OVER_CONTRACT,4575.2,3887.2,billed $2.66/mi vs contract $2.26/mi,688.0,DISPUTE: short-pay and request credit
+INV501465,Carrier A,BOL101554,2026-11-05,FSC_WRONG_WEEK,314.5,310.8,billed $0.85/mi vs $0.84/mi for ship week 2026-10-19,3.7,DISPUTE: short-pay and request credit
+INV505373,Carrier C,BOL105676,2026-11-05,RATE_OVER_CONTRACT,1324.3,1197.2,billed $3.23/mi vs contract $2.92/mi,127.1,DISPUTE: short-pay and request credit
+INV502863D,Carrier F,BOL103021,2026-11-06,DUPLICATE_BILL,2431.6,0.0,BOL already billed on an earlier invoice,2431.6,DISPUTE: short-pay and request credit
+INV504353,Carrier A,BOL104608,2026-11-06,FSC_WRONG_WEEK,97.75,96.6,billed $0.85/mi vs $0.84/mi for ship week 2026-10-19,1.15,DISPUTE: short-pay and request credit
+INV500427,Carrier D,BOL100448,2026-11-07,FSC_WRONG_WEEK,1990.8,1943.4,billed $0.84/mi vs $0.82/mi for ship week 2026-10-05,47.4,DISPUTE: short-pay and request credit
+INV500897,Carrier F,BOL100955,2026-11-07,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 0.77 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV503342,Carrier E,BOL103544,2026-11-08,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV501078,Carrier C,BOL101150,2026-11-10,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.33 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV501563,Carrier B,BOL1401563,2026-11-10,NO_MATCHING_BOL,2982.2,0.0,BOL not found in TMS shipments,2982.2,DISPUTE: short-pay and request credit
+INV502250,Carrier E,BOL102378,2026-11-10,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.83 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV503099,Carrier H,BOL103278,2026-11-10,FSC_WRONG_WEEK,2099.5,2074.8,billed $0.85/mi vs $0.84/mi for ship week 2026-10-19,24.7,DISPUTE: short-pay and request credit
+INV503489,Carrier A,BOL103700,2026-11-10,DETENTION_UNSUPPORTED,468.75,318.75,"billed 6.25 h vs 4.25 h supported by POD (dwell 6.38 h, 2 h free)",150.0,DISPUTE: short-pay and request credit
+INV503886D,Carrier H,BOL104119,2026-11-10,DUPLICATE_BILL,511.5,0.0,BOL already billed on an earlier invoice,511.5,DISPUTE: short-pay and request credit
+INV505046D,Carrier F,BOL105336,2026-11-10,DUPLICATE_BILL,6221.19,0.0,BOL already billed on an earlier invoice,6221.19,DISPUTE: short-pay and request credit
+INV500742,Carrier F,BOL100790,2026-11-11,RATE_OVER_CONTRACT,5125.6,4472.0,billed $2.98/mi vs contract $2.60/mi,653.6,DISPUTE: short-pay and request credit
+INV502773,Carrier D,BOL102927,2026-11-11,FSC_WRONG_WEEK,621.6,606.8,billed $0.84/mi vs $0.82/mi for ship week 2026-10-12,14.8,DISPUTE: short-pay and request credit
+INV500634,Carrier A,BOL100675,2026-11-13,DETENTION_UNSUPPORTED,112.5,0.0,"billed 1.50 h vs 0.00 h supported by POD (dwell 1.60 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV505528,Carrier E,BOL105838,2026-11-13,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.12 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV502934,Carrier A,BOL103096,2026-11-14,LUMPER_NO_RECEIPT,262.0,0.0,"lumper billed, no receipt on POD",262.0,DISPUTE: short-pay and request credit
+INV502097,Carrier D,BOL102213,2026-11-16,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 0.90 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV500317,Carrier F,BOL100333,2026-11-17,MILES_OVER_LANE,6816.0,6180.0,billed 2272 mi vs contract lane 2060 mi,636.0,DISPUTE: short-pay and request credit
+INV501729,Carrier A,BOL101829,2026-11-17,MILES_OVER_LANE,553.68,543.15,billed 128 mi vs contract lane 115 mi,10.53,DISPUTE: short-pay and request credit
+INV502673,Carrier B,BOL102822,2026-11-17,LUMPER_NO_RECEIPT,207.0,0.0,"lumper billed, no receipt on POD",207.0,DISPUTE: short-pay and request credit
+INV502709,Carrier F,BOL1402709,2026-11-17,NO_MATCHING_BOL,3762.05,0.0,BOL not found in TMS shipments,3762.05,DISPUTE: short-pay and request credit
+INV504457,Carrier C,BOL104716,2026-11-17,DETENTION_UNSUPPORTED,393.75,281.25,"billed 5.25 h vs 3.75 h supported by POD (dwell 5.83 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV501203,Carrier F,BOL101281,2026-11-18,RATE_OVER_CONTRACT,1780.8,1624.0,billed $3.18/mi vs contract $2.90/mi,156.8,DISPUTE: short-pay and request credit
+INV502621,Carrier G,BOL102768,2026-11-19,FSC_WRONG_WEEK,1444.8,1410.4,billed $0.84/mi vs $0.82/mi for ship week 2026-10-12,34.4,DISPUTE: short-pay and request credit
+INV503309,Carrier B,BOL103508,2026-11-19,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 0.52 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV501656,Carrier H,BOL101752,2026-11-20,LUMPER_NO_RECEIPT,263.0,0.0,"lumper billed, no receipt on POD",263.0,DISPUTE: short-pay and request credit
+INV504532D,Carrier C,BOL104793,2026-11-20,DUPLICATE_BILL,1641.6,0.0,BOL already billed on an earlier invoice,1641.6,DISPUTE: short-pay and request credit
+INV504686,Carrier F,BOL104953,2026-11-20,MILES_OVER_LANE,6838.72,6200.6,billed 2272 mi vs contract lane 2060 mi,638.12,DISPUTE: short-pay and request credit
+INV500154,Carrier E,BOL100162,2026-11-21,RATE_OVER_CONTRACT,1279.2,1115.2,billed $3.12/mi vs contract $2.72/mi,164.0,DISPUTE: short-pay and request credit
+INV500276,Carrier B,BOL100291,2026-11-21,LUMPER_NO_RECEIPT,242.0,0.0,"lumper billed, no receipt on POD",242.0,DISPUTE: short-pay and request credit
+INV502020,Carrier F,BOL102131,2026-11-21,RATE_OVER_CONTRACT,2464.2,2138.6,billed $3.33/mi vs contract $2.89/mi,325.6,DISPUTE: short-pay and request credit
+INV505746,Carrier D,BOL106064,2026-11-21,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505267,Carrier E,BOL105567,2026-11-22,FSC_WRONG_WEEK,468.0,486.0,billed $0.78/mi vs $0.81/mi for ship week 2026-11-09,-18.0,"UNDERBILLED: pay as billed, expect rebill"
+INV503251,Carrier E,BOL103447,2026-11-23,FSC_WRONG_WEEK,688.5,714.0,billed $0.81/mi vs $0.84/mi for ship week 2026-11-02,-25.5,"UNDERBILLED: pay as billed, expect rebill"
+INV500428,Carrier D,BOL100449,2026-11-24,DETENTION_UNSUPPORTED,318.75,206.25,"billed 4.25 h vs 2.75 h supported by POD (dwell 4.88 h, 2 h free)",112.5,DISPUTE: short-pay and request credit
+INV501849,Carrier F,BOL101953,2026-11-24,MILES_OVER_LANE,6434.25,5934.0,billed 1865 mi vs contract lane 1720 mi,500.25,DISPUTE: short-pay and request credit
+INV503571,Carrier G,BOL103785,2026-11-24,RATE_OVER_CONTRACT,1612.1,1514.1,billed $3.29/mi vs contract $3.09/mi,98.0,DISPUTE: short-pay and request credit
+INV502615,Carrier B,BOL102761,2026-11-25,MILES_OVER_LANE,1076.3,1007.6,billed 235 mi vs contract lane 220 mi,68.7,DISPUTE: short-pay and request credit
+INV500315,Carrier F,BOL100331,2026-11-27,FSC_WRONG_WEEK,1864.2,1935.9,billed $0.78/mi vs $0.81/mi for ship week 2026-11-09,-71.7,"UNDERBILLED: pay as billed, expect rebill"
+INV501380D,Carrier F,BOL101467,2026-11-27,DUPLICATE_BILL,2233.2,0.0,BOL already billed on an earlier invoice,2233.2,DISPUTE: short-pay and request credit
+INV502454,Carrier A,BOL102591,2026-11-28,STOP_OFF_OVER,300.0,200.0,billed 3 stops vs 2 in TMS,100.0,DISPUTE: short-pay and request credit
+INV500783,Carrier A,BOL100835,2026-11-29,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.60 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV500900,Carrier A,BOL100958,2026-11-29,FSC_WRONG_WEEK,299.7,310.8,billed $0.81/mi vs $0.84/mi for ship week 2026-11-02,-11.1,"UNDERBILLED: pay as billed, expect rebill"
+INV504228,Carrier A,BOL1404228,2026-11-29,NO_MATCHING_BOL,1528.2,0.0,BOL not found in TMS shipments,1528.2,DISPUTE: short-pay and request credit
+INV500765,Carrier A,BOL100815,2026-11-30,DETENTION_UNSUPPORTED,75.0,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.70 h, 2 h free)",75.0,DISPUTE: short-pay and request credit
+INV505304,Carrier D,BOL105605,2026-11-30,FSC_WRONG_WEEK,171.6,178.2,billed $0.78/mi vs $0.81/mi for ship week 2026-11-09,-6.6,"UNDERBILLED: pay as billed, expect rebill"
+INV503434,Carrier A,BOL103642,2026-12-01,MILES_OVER_LANE,2724.92,2466.0,billed 663 mi vs contract lane 600 mi,258.92,DISPUTE: short-pay and request credit
+INV501296,Carrier A,BOL101381,2026-12-04,RATE_OVER_CONTRACT,1896.0,1680.0,billed $3.16/mi vs contract $2.80/mi,216.0,DISPUTE: short-pay and request credit
+INV502156D,Carrier A,BOL102278,2026-12-04,DUPLICATE_BILL,2184.0,0.0,BOL already billed on an earlier invoice,2184.0,DISPUTE: short-pay and request credit
+INV504513,Carrier F,BOL104774,2026-12-04,FSC_WRONG_WEEK,1444.8,1462.0,billed $0.84/mi vs $0.85/mi for ship week 2026-10-26,-17.2,"UNDERBILLED: pay as billed, expect rebill"
+INV500570,Carrier B,BOL100602,2026-12-05,MILES_OVER_LANE,4213.44,3800.0,billed 1386 mi vs contract lane 1250 mi,413.44,DISPUTE: short-pay and request credit
+INV502578,Carrier D,BOL102720,2026-12-05,MILES_OVER_LANE,5708.25,5074.0,billed 1935 mi vs contract lane 1720 mi,634.25,DISPUTE: short-pay and request credit
+INV505673,Carrier D,BOL105989,2026-12-05,DETENTION_UNSUPPORTED,75.02,0.0,"billed 1.00 h vs 0.00 h supported by POD (dwell 1.03 h, 2 h free)",75.02,DISPUTE: short-pay and request credit
+INV503819,Carrier B,BOL104047,2026-12-06,FSC_WRONG_WEEK,925.0,975.0,billed $0.74/mi vs $0.78/mi for ship week 2026-11-16,-50.0,"UNDERBILLED: pay as billed, expect rebill"
+INV503824,Carrier A,BOL104052,2026-12-06,DETENTION_UNSUPPORTED,187.5,0.0,"billed 2.50 h vs 0.00 h supported by POD (dwell 1.27 h, 2 h free)",187.5,DISPUTE: short-pay and request credit
+INV502665,Carrier E,BOL102813,2026-12-07,FSC_WRONG_WEEK,287.01,303.4,billed $0.70/mi vs $0.74/mi for ship week 2026-11-23,-16.39,"UNDERBILLED: pay as billed, expect rebill"
+INV502851,Carrier B,BOL103008,2026-12-07,MILES_OVER_LANE,3280.34,2974.8,billed 816 mi vs contract lane 740 mi,305.54,DISPUTE: short-pay and request credit
+INV503553D,Carrier A,BOL103767,2026-12-07,DUPLICATE_BILL,1650.4,0.0,BOL already billed on an earlier invoice,1650.4,DISPUTE: short-pay and request credit
+INV505771,Carrier B,BOL106094,2026-12-07,MILES_OVER_LANE,3212.3,2859.3,billed 910 mi vs contract lane 810 mi,353.0,DISPUTE: short-pay and request credit
+INV505023,Carrier F,BOL105312,2026-12-08,RATE_OVER_CONTRACT,6859.3,6285.7,billed $2.87/mi vs contract $2.63/mi,573.6,DISPUTE: short-pay and request credit
+INV504519,Carrier E,BOL104780,2026-12-09,RATE_OVER_CONTRACT,2626.5,2405.5,billed $3.09/mi vs contract $2.83/mi,221.0,DISPUTE: short-pay and request credit
+INV500549,Carrier A,BOL100580,2026-12-10,FSC_WRONG_WEEK,85.1,89.7,billed $0.74/mi vs $0.78/mi for ship week 2026-11-16,-4.6,"UNDERBILLED: pay as billed, expect rebill"
+INV501008,Carrier E,BOL101077,2026-12-10,LUMPER_NO_RECEIPT,247.0,0.0,"lumper billed, no receipt on POD",247.0,DISPUTE: short-pay and request credit
+INV502563,Carrier A,BOL102705,2026-12-11,STOP_OFF_OVER,100.0,0.0,billed 1 stops vs 0 in TMS,100.0,DISPUTE: short-pay and request credit
+INV505524,Carrier D,BOL105834,2026-12-12,RATE_OVER_CONTRACT,2881.5,2448.0,billed $3.39/mi vs contract $2.88/mi,433.5,DISPUTE: short-pay and request credit
+INV501315,Carrier A,BOL101402,2026-12-13,FSC_WRONG_WEEK,428.8,448.0,billed $0.67/mi vs $0.70/mi for ship week 2026-11-30,-19.2,"UNDERBILLED: pay as billed, expect rebill"

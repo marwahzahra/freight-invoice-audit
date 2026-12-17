@@ -1,0 +1,37 @@
+lane_id,origin,destination,lane_miles,carrier,rate_per_mile
+L01,"Reno, NV","Plant (Bay Area, CA)",220,Carrier B,3.8
+L01,"Reno, NV","Plant (Bay Area, CA)",220,Carrier D,3.48
+L02,"Sparks, NV","Plant (Bay Area, CA)",225,Carrier B,3.54
+L03,"Sacramento, CA","Plant (Bay Area, CA)",115,Carrier C,3.15
+L03,"Sacramento, CA","Plant (Bay Area, CA)",115,Carrier A,3.28
+L04,"Stockton, CA","Plant (Bay Area, CA)",75,Carrier H,3.08
+L05,"Fresno, CA","Plant (Bay Area, CA)",155,Carrier A,3.19
+L06,"Los Angeles, CA","Plant (Bay Area, CA)",370,Carrier A,3.08
+L07,"Ontario, CA","Plant (Bay Area, CA)",410,Carrier E,2.72
+L07,"Ontario, CA","Plant (Bay Area, CA)",410,Carrier C,2.92
+L08,"San Diego, CA","Plant (Bay Area, CA)",490,Carrier A,2.63
+L08,"San Diego, CA","Plant (Bay Area, CA)",490,Carrier G,3.09
+L09,"Phoenix, AZ","Plant (Bay Area, CA)",740,Carrier B,3.18
+L09,"Phoenix, AZ","Plant (Bay Area, CA)",740,Carrier D,2.7
+L10,"Tucson, AZ","Plant (Bay Area, CA)",850,Carrier D,2.88
+L10,"Tucson, AZ","Plant (Bay Area, CA)",850,Carrier E,2.83
+L11,"Las Vegas, NV","Plant (Bay Area, CA)",560,Carrier E,3.11
+L11,"Las Vegas, NV","Plant (Bay Area, CA)",560,Carrier F,2.9
+L12,"Salt Lake City, UT","Plant (Bay Area, CA)",740,Carrier F,2.89
+L12,"Salt Lake City, UT","Plant (Bay Area, CA)",740,Carrier B,2.93
+L13,"Portland, OR","Plant (Bay Area, CA)",640,Carrier A,2.62
+L14,"Seattle, WA","Plant (Bay Area, CA)",810,Carrier B,2.72
+L15,"Boise, ID","Plant (Bay Area, CA)",600,Carrier A,2.8
+L15,"Boise, ID","Plant (Bay Area, CA)",600,Carrier E,3.01
+L16,"Denver, CO","Plant (Bay Area, CA)",1250,Carrier B,2.3
+L17,"Dallas, TX","Plant (Bay Area, CA)",1720,Carrier A,2.23
+L18,"Austin, TX","Plant (Bay Area, CA)",1720,Carrier G,2.26
+L19,"Monterrey, MX (border xfer Laredo, TX)","Plant (Bay Area, CA)",1720,Carrier D,2.21
+L19,"Monterrey, MX (border xfer Laredo, TX)","Plant (Bay Area, CA)",1720,Carrier F,2.6
+L20,"Chicago, IL","Plant (Bay Area, CA)",2130,Carrier H,2.33
+L21,"Detroit, MI","Plant (Bay Area, CA)",2390,Carrier F,2.63
+L22,"Atlanta, GA","Plant (Bay Area, CA)",2470,Carrier H,2.52
+L23,"Columbus, OH","Plant (Bay Area, CA)",2370,Carrier D,2.49
+L23,"Columbus, OH","Plant (Bay Area, CA)",2370,Carrier E,2.15
+L24,"Memphis, TN","Plant (Bay Area, CA)",2060,Carrier F,2.16
+L24,"Memphis, TN","Plant (Bay Area, CA)",2060,Carrier E,2.36

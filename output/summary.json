@@ -1,0 +1,112 @@
+{
+  "invoices_audited": 5932,
+  "billed_usd": 19368313.99,
+  "invoices_disputed": 461,
+  "overcharge_usd": 343298.18,
+  "overcharge_pct_of_billed": 1.77,
+  "underbilled_invoices": 56,
+  "underbilled_usd": 1177.35,
+  "by_check": [
+    {
+      "check_name": "DUPLICATE_BILL",
+      "invoices": 61,
+      "overcharge_usd": 191511.33
+    },
+    {
+      "check_name": "NO_MATCHING_BOL",
+      "invoices": 21,
+      "overcharge_usd": 73782.74
+    },
+    {
+      "check_name": "RATE_OVER_CONTRACT",
+      "invoices": 114,
+      "overcharge_usd": 38808.02
+    },
+    {
+      "check_name": "MILES_OVER_LANE",
+      "invoices": 57,
+      "overcharge_usd": 16717.41
+    },
+    {
+      "check_name": "DETENTION_UNSUPPORTED",
+      "invoices": 77,
+      "overcharge_usd": 9299.96
+    },
+    {
+      "check_name": "LUMPER_NO_RECEIPT",
+      "invoices": 35,
+      "overcharge_usd": 8193.98
+    },
+    {
+      "check_name": "STOP_OFF_OVER",
+      "invoices": 30,
+      "overcharge_usd": 3000.01
+    },
+    {
+      "check_name": "FSC_WRONG_WEEK",
+      "invoices": 66,
+      "overcharge_usd": 1984.73
+    }
+  ],
+  "by_carrier": [
+    {
+      "carrier": "Carrier C",
+      "invoices": 22,
+      "overcharge_usd": 9587.95,
+      "pct_of_billed": 2.68
+    },
+    {
+      "carrier": "Carrier F",
+      "invoices": 77,
+      "overcharge_usd": 75565.83,
+      "pct_of_billed": 1.9
+    },
+    {
+      "carrier": "Carrier H",
+      "invoices": 37,
+      "overcharge_usd": 50061.21,
+      "pct_of_billed": 1.9
+    },
+    {
+      "carrier": "Carrier B",
+      "invoices": 85,
+      "overcharge_usd": 46898.01,
+      "pct_of_billed": 1.85
+    },
+    {
+      "carrier": "Carrier E",
+      "invoices": 75,
+      "overcharge_usd": 61849.53,
+      "pct_of_billed": 1.78
+    },
+    {
+      "carrier": "Carrier D",
+      "invoices": 53,
+      "overcharge_usd": 53341.24,
+      "pct_of_billed": 1.77
+    },
+    {
+      "carrier": "Carrier A",
+      "invoices": 89,
+      "overcharge_usd": 32849.38,
+      "pct_of_billed": 1.41
+    },
+    {
+      "carrier": "Carrier G",
+      "invoices": 23,
+      "overcharge_usd": 13145.03,
+      "pct_of_billed": 1.26
+    }
+  ],
+  "accrual": {
+    "close_date": "2026-11-30",
+    "open_loads": 304,
+    "accrual_usd": 1030090.95,
+    "loads_billed_since_close": 206,
+    "lane_level_error_usd": 88.1,
+    "lane_level_error_pct": 0.01,
+    "average_cost_error_usd": 15076.0,
+    "average_cost_error_pct": 2.15,
+    "carriers_billed_over_approved_usd": 3771.77
+  }
+}
